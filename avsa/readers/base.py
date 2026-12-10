@@ -1,6 +1,7 @@
 """Reader boundary shared by live backends and offline recordings."""
 
 from contextlib import AbstractContextManager
+from dataclasses import dataclass
 from typing import Protocol, TypedDict
 
 
@@ -16,6 +17,23 @@ class OCRLine(TypedDict):
     confidence: float
     words: list[Word]
     raw_words: list[Word]
+
+
+@dataclass(frozen=True)
+class ReadMetrics:
+    backend: str
+    status: str
+    latency_ms: float
+    http_status: int | None = None
+    prompt_tokens: int | None = None
+    completion_tokens: int | None = None
+    total_tokens: int | None = None
+
+
+@dataclass(frozen=True)
+class MeasuredRead:
+    lines: list[OCRLine]
+    metrics: ReadMetrics
 
 
 class RegionReader(Protocol):

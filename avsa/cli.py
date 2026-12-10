@@ -3,6 +3,7 @@
 import argparse
 from itertools import islice
 import json
+import os
 from pathlib import Path
 import sys
 
@@ -13,6 +14,7 @@ from .core.documents import ROOT, load_paths, page_range
 from .benchmark.runner import BUDGETS, MAIN_BUDGET, CachedReader, evaluate, report
 from .routing.ranker import WEIGHTS, Ranker, fit, samples
 from .readers.tesseract_js import ReaderRuntime
+from .readers.openai_compatible import OpenAICompatibleVLMReader
 from .query import run_query
 from .batch import cli as batch_cli
 from .routing.scheduler import DEFAULT_STRATEGY, IMAGE_STRATEGIES, STRATEGIES
@@ -45,7 +47,18 @@ def read_query(args):
         fields = parse_task(raw).fields if args.strategy in ("hybrid", "audited", "scan-audit") else ()
         pages = load_paths(args.files, page_range(args.pages), fields)
     ranker = Ranker.load(args.weights) if args.strategy == "learned" else None
-    with ReaderRuntime().open() as engine:
+    if args.reader == "vlm":
+        endpoint = os.environ.get("AVSA_VLM_BASE_URL")
+        model = os.environ.get("AVSA_VLM_MODEL")
+        if not endpoint or not model:
+            raise ValueError("VLM 查询需要设置 AVSA_VLM_BASE_URL 和 AVSA_VLM_MODEL")
+        runtime = OpenAICompatibleVLMReader(
+            endpoint, model, api_key=os.environ.get("AVSA_VLM_API_KEY"),
+            timeout=float(os.environ.get("AVSA_VLM_TIMEOUT", "30")),
+        )
+    else:
+        runtime = ReaderRuntime()
+    with runtime.open() as engine:
         result = run_query(parse_task(raw), pages, args.budget, engine, args.strategy, ranker)
     write_json(result, args.output)
 
@@ -55,6 +68,7 @@ def make_parser():
     sub = cli.add_subparsers(dest="command", required=True)
     query = sub.add_parser("query", help="实时读取文件或内置样例")
     query.add_argument("--example")
+    query.add_argument("--reader", choices=("ocr", "vlm"), default="ocr")
     query.add_argument("--task", type=Path)
     query.add_argument("--files", type=Path, nargs="+", help="支持 PDF、JPG、PNG、WebP")
     query.add_argument("--pages", help="只在单个 PDF 时可用，例如 2,5-8")
