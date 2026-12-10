@@ -1,1 +1,8 @@
 batch/vendor/** linguist-vendored
+
+# Frozen or redistributed source bytes
+archive/** -text
+studies/** -text
+tests/fixtures/frozen/** -text
+avsa/data/** -text
+examples/batch/** -text

@@ -1,5 +1,7 @@
 # Active-Visual-Search-Agent
 
+> Phase 1 introduces the `avsa` package. Install with `pip install -e .` and run `avsa --help`. The sections below document the frozen original runtime. See the [archive restore guide](archive/studies/README.md) for provenance and live OCR setup.
+
 **English** · [简体中文](README.zh-CN.md)
 
 ## Overview
@@ -9,8 +11,8 @@ Active Visual Search Agent locates and verifies receipt stamp dates and body tex
 **Results.** With a cap of 1,000,000 pixels per query, the updated policy improved joint verification from 3/13 to 4/13 on previously seen conditions. Both policies passed 1/4 conditions across two held-out letters.
 
 - [Windows quickstart](#windows-quickstart)
-- [Latest experiment and demo (Chinese)](outputs/主动视觉搜索_印章候选覆盖_2026-11-25/README.md)
-- [OCR engine and app (Chinese)](outputs/document-evidence-agent-v3.2/README.md)
+- [Latest experiment and demo (Chinese)](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/outputs/主动视觉搜索_印章候选覆盖_2026-11-25/README.md)
+- [OCR engine and app (Chinese)](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/outputs/document-evidence-agent-v3.2/README.md)
 
 <a name="windows-快速开始"></a>
 
@@ -33,11 +35,11 @@ sh batch.sh run examples/quickstart.json --state local-run/quickstart.sqlite
 sh batch.sh status --state local-run/quickstart.sqlite
 ```
 
-The [single-job example](batch/examples/quickstart.json) should report one completed job, zero failures, and a `verified` result. Rerun the same command with the same state file to resume. The example has been verified on macOS. End-to-end Windows/WSL testing is pending. [Detailed setup and troubleshooting (Chinese)](batch/WINDOWS.md)
+The [single-job example](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/batch/examples/quickstart.json) should report one completed job, zero failures, and a `verified` result. Rerun the same command with the same state file to resume. The example has been verified on macOS. End-to-end Windows/WSL testing is pending. [Detailed setup and troubleshooting (Chinese)](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/batch/WINDOWS.md)
 
 ## Batch processing
 
-The batch CLI accepts JSON job lists for local scans and PDFs. It records OCR reads, coordinates, pixel costs and results in SQLite. Restarting with the same manifest preserves completed jobs. A failed job can be retried separately once its inputs are repaired. [Batch CLI reference (Chinese)](batch/README.md)
+The batch CLI accepts JSON job lists for local scans and PDFs. It records OCR reads, coordinates, pixel costs and results in SQLite. Restarting with the same manifest preserves completed jobs. A failed job can be retried separately once its inputs are repaired. [Batch CLI reference (Chinese)](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/batch/README.md)
 
 | Verified scenario | Observed behavior |
 | --- | --- |
@@ -46,7 +48,7 @@ The batch CLI accepts JSON job lists for local scans and PDFs. It records OCR re
 | Second writer or changed job list | The CLI rejected the conflicting run. |
 | Griffith scan with a distractor page | Both requested fields were verified on the same page in 938,863 pixels. |
 
-See the [job manifest](batch/examples/jobs.json) and [recorded acceptance checks](batch/acceptance-results.json). The example deliberately includes invalid jobs to exercise failure handling. No explicit resume action is required beyond rerunning the same manifest and state file.
+See the [job manifest](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/batch/examples/jobs.json) and [recorded acceptance checks](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/batch/acceptance-results.json). The example deliberately includes invalid jobs to exercise failure handling. No explicit resume action is required beyond rerunning the same manifest and state file.
 
 ## Replay
 
@@ -69,4 +71,4 @@ Run the fetch command again to resume a partial archive download. The scans are 
 
 ## November 2026 sample expansion
 
-The [independent receipts study](studies/independent-receipts-2026-11-27/) adds eight scanned letters from three archives. Each letter was tested alone and with a distractor page for 16 conditions. At 1,000,000 pixels per query, the earlier policy verified both fields in 2/16 conditions and month-based reranking did so in 1/16. The [per-condition ledger](studies/independent-receipts-2026-11-27/results/rows.tsv) and replay commands accompany the inputs.
+The [independent receipts study](https://github.com/SyzLord/Active-Visual-Search-Agent/tree/ffd67b52b9ea3a2c16398ff2194f744a22727aad/studies/independent-receipts-2026-11-27/) adds eight scanned letters from three archives. Each letter was tested alone and with a distractor page for 16 conditions. At 1,000,000 pixels per query, the earlier policy verified both fields in 2/16 conditions and month-based reranking did so in 1/16. The [per-condition ledger](https://github.com/SyzLord/Active-Visual-Search-Agent/blob/ffd67b52b9ea3a2c16398ff2194f744a22727aad/studies/independent-receipts-2026-11-27/results/rows.tsv) and replay commands accompany the inputs.

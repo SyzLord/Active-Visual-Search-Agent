@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avsa"
+version = "0.1.0"
+description = "Budget-aware active visual search and document evidence"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10,<14", "numpy>=1.26,<3", "pypdfium2>=4.30,<6"]
+
+[project.optional-dependencies]
+ocr = ["rapidocr>=3.10,<4", "onnxruntime>=1.17,<2"]
+vlm = []
+plot = ["matplotlib>=3.8,<4"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+avsa = "avsa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["avsa", "avsa.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+avsa = ["data/**/*", "data/*"]
+"avsa.web" = ["static/*"]
+"avsa.readers" = ["ocr.cjs"]

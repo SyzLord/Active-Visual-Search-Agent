@@ -11,3 +11,15 @@ node_modules/
 cowell-original.pdf
 tweed-original.pdf
 *.pdf.part
+
+# Runtime output and restored archives
+/archive/studies/materialized/
+/local-run/
+/.cache/
+/build/
+/dist/
+*.egg-info/
+.pytest_cache/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite.lock

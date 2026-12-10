@@ -1,0 +1,2793 @@
+{
+  "baseline_commit": "ffd67b52b9ea3a2c16398ff2194f744a22727aad",
+  "file_count": 398,
+  "tracked_bytes": 102546844,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "git_oid": "ca8844d5b8b3b748c776d29e83b2f879d4c86d19",
+      "bytes": 34,
+      "sha256": "4e2d8c75c866b87df6d58d9121a374a3999f627b64cd0e7a7c0eacd20346fdc6"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_oid": "d66b3dd4f53a023c425de5f0a61d447e93bb5ea7",
+      "bytes": 179,
+      "sha256": "3d9ef1722edf9ddbd9d687c08b8711b9c8630cf57035b4033ae0b95cf28052d2"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_oid": "32c100f2c0a67adae01854821f17d87116d6dd20",
+      "bytes": 4553,
+      "sha256": "64f47bf49c27454819ea0db38203f28e613cb1700e2008fea645d1d1f00fc439"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "mode": "100644",
+      "git_oid": "b0791df638179ae3f72adbc0e4a178e85f624111",
+      "bytes": 3368,
+      "sha256": "93e88357f6fa3be883b250bffa31500214d6782818f777dbdeaf02d36614be33"
+    },
+    {
+      "path": "batch/README.md",
+      "mode": "100644",
+      "git_oid": "9a5cb6d053dc4609b9c04356010a8141f0d1490b",
+      "bytes": 5625,
+      "sha256": "5ca0b8990efa2df3d03e14a82589a0749cd2a61d46126ed074dca8fb69f3144b"
+    },
+    {
+      "path": "batch/WINDOWS.md",
+      "mode": "100644",
+      "git_oid": "78b43631f148ca46c2b0c09e63f9daf78113702c",
+      "bytes": 3824,
+      "sha256": "99137864fb93c4bc2c304c6ef3e2117f6f82dfac22725aac706faffffd8f62e2"
+    },
+    {
+      "path": "batch/acceptance-results.json",
+      "mode": "100644",
+      "git_oid": "42950882cbb6daff408439548c36fa3ae4db20e9",
+      "bytes": 878,
+      "sha256": "3a9b0e47cb3027b35a6d8dfd3ed72a671f9ce36337b286c9a4c6ca6e73c93474"
+    },
+    {
+      "path": "batch/acceptance.py",
+      "mode": "100644",
+      "git_oid": "9c0a27287e8463fd98e50b371a366d0fcd50e780",
+      "bytes": 7721,
+      "sha256": "c429f2f53e011df4b2da4a02a7ac48b1ceab8474c3f27ebb053c105e187eb140"
+    },
+    {
+      "path": "batch/batch.py",
+      "mode": "100644",
+      "git_oid": "e4480ecf2d02b133557347173f48c20d214f9c2d",
+      "bytes": 5953,
+      "sha256": "035e73fa09ee6201537485dfd11de10aa2a8df8f40ef66fb6187bbff2f65e822"
+    },
+    {
+      "path": "batch/batch.sh",
+      "mode": "100755",
+      "git_oid": "12f29d438c7814c366ffca9fdb0b5e423daf0124",
+      "bytes": 585,
+      "sha256": "503f21af52caa7dee8582e1097423fc53063d40ae1b2a698c769b0b920653b0a"
+    },
+    {
+      "path": "batch/batch_engine.py",
+      "mode": "100644",
+      "git_oid": "e5e0d9478fb00807776d7a978ab7ca6e2d3b4535",
+      "bytes": 8828,
+      "sha256": "6a062ac265c30bca01520937f9f38e9d083746e542998769c88597bce0d78a54"
+    },
+    {
+      "path": "batch/batch_state.py",
+      "mode": "100644",
+      "git_oid": "8433054d4bfe17169ee69f846ffeeb8314d792b9",
+      "bytes": 6022,
+      "sha256": "74f56dfd5540d472b52c7d13377cb86ef04caec01f18f87b873eef823e8415be"
+    },
+    {
+      "path": "batch/examples/data/cowell.png",
+      "mode": "100644",
+      "git_oid": "40eee78e13a216f950661eb2fea736a5dcd9c463",
+      "bytes": 881938,
+      "sha256": "f29690e362f7f59f28f0fee3900eaf655a1f530c1ba33f3564d69ae78ed619c6"
+    },
+    {
+      "path": "batch/examples/data/griffith.png",
+      "mode": "100644",
+      "git_oid": "771c0fd9b7926b4941204cb6a0f3bef4012c3716",
+      "bytes": 54838,
+      "sha256": "3e3b02b832c6cc79ba7193e94cf9d2d7e8d7daa8a145e68eab550127e9be7bcc"
+    },
+    {
+      "path": "batch/examples/data/segal.png",
+      "mode": "100644",
+      "git_oid": "335489f0c49b89f44c22fc7e907e8ecc2ef815d5",
+      "bytes": 366685,
+      "sha256": "4c63b33a2714ec0e33dc38a1446bdf47a320a7509cc40b86387498f4f4b6109a"
+    },
+    {
+      "path": "batch/examples/data/younger-original.pdf",
+      "mode": "100644",
+      "git_oid": "7193a6c75d6d3b069898774a1ca2f2e841ac107d",
+      "bytes": 1397315,
+      "sha256": "ca63cb3d26ba168eadc0ca401391232c8cdbbc7494583fa715dc44c67d8bff0e"
+    },
+    {
+      "path": "batch/examples/jobs.json",
+      "mode": "100644",
+      "git_oid": "8ad1173114cb8566fb090c841ba329ce8b1ed128",
+      "bytes": 1077,
+      "sha256": "7b88346903663413dfd33c8e6987a7d56fa22fa7ce9099ba9a7c1c1717c21eba"
+    },
+    {
+      "path": "batch/examples/quickstart.json",
+      "mode": "100644",
+      "git_oid": "b6e2a10d60760cd0eff540758356c13e6e069596",
+      "bytes": 294,
+      "sha256": "01db002204220bdb272695ac9e65ff3f6545f3f8d15951f7ba324467ff2263c4"
+    },
+    {
+      "path": "batch/examples/sources.md",
+      "mode": "100644",
+      "git_oid": "16660e90181ef7f1e4e2076e355ee9c7b2ef7e36",
+      "bytes": 900,
+      "sha256": "e7ddd7a3fa54a03fe041a7e5220f3979e278982102e5c5746321c6a14a707c15"
+    },
+    {
+      "path": "batch/pack.py",
+      "mode": "100644",
+      "git_oid": "f938335c20546f0fae069ebe952e9f3bc3d8d827",
+      "bytes": 1128,
+      "sha256": "f5e5e12009f92bc4f831d37b1b3f40585ee880807ff6c5e06feea78321d752c4"
+    },
+    {
+      "path": "batch/vendor-files.txt",
+      "mode": "100644",
+      "git_oid": "d5c7e2a13c36726de238f77413860117262c1e04",
+      "bytes": 1939,
+      "sha256": "767a22f46802efb2653d18c8094c2a0c795e97112337852d4a8f5315ecc7ce82"
+    },
+    {
+      "path": "batch/vendor.sha256",
+      "mode": "100644",
+      "git_oid": "acd664c5df457e9703e0d310313c32bf5510915d",
+      "bytes": 4640,
+      "sha256": "7bb925148b366ec2a793ee7e0ba9a3cf0e5354e4f6cda5605104a1ed4da34c0a"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/data/ocr/LICENSE.txt",
+      "mode": "100644",
+      "git_oid": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/data/ocr/SOURCE.json",
+      "mode": "100644",
+      "git_oid": "51aaa24b66c0d6b7e33d4349b6c939eb0fa1177b",
+      "bytes": 328,
+      "sha256": "eb912dcb197dbb27ce2ae3ce4475499dc5a30812b2ab3f3dc661da9d11b9d391"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/data/ocr/eng.traineddata",
+      "mode": "100644",
+      "git_oid": "bbef4675053b5b468cdb477053e28b1c698ba08e",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/package.json",
+      "mode": "100644",
+      "git_oid": "dd7614c259c001836fb019f760f48e492debec72",
+      "bytes": 187,
+      "sha256": "c0e6c7f431f000efa11921e31f0fa341f95b1f53664bdd0cadeab536d8ffe0cf"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/requirements.txt",
+      "mode": "100644",
+      "git_oid": "859513da8681fe3ef61d0253c0d18c745798bcd5",
+      "bytes": 46,
+      "sha256": "afa2f7723354f5056bf9b870673e9ccdc025818c6c93b141a43e215fbd997185"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/__init__.py",
+      "mode": "100644",
+      "git_oid": "8b5d7f65ba5e57c454089815a749657c571eb3ca",
+      "bytes": 51,
+      "sha256": "f56c4ace82a7017280cbe92f896f51f4745d9e7ab8567dc5412cc190e42696ce"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/audit.py",
+      "mode": "100644",
+      "git_oid": "7b182a0137cd7abbfc8d043e0b9f895ab027f22d",
+      "bytes": 4611,
+      "sha256": "30258ba5f39e6f6313fac367c4dd8a262488235e4138672f7b081780d8c3e6db"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/core.py",
+      "mode": "100644",
+      "git_oid": "415b80713144a7b36996274124f5450d8c304ba7",
+      "bytes": 7535,
+      "sha256": "069a4d9b86eb766fd854a3e7cfbf6e2aa9f4086e7796aa1dd3ccdff1dc2cafc8"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/documents.py",
+      "mode": "100644",
+      "git_oid": "c0e4223472dd128f55b2dc95d4df0d53a4c233e4",
+      "bytes": 6364,
+      "sha256": "896804a09fd5050f681885c114d6bdf0416e34cce5ec8640eb503745b612365f"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/ocr.cjs",
+      "mode": "100644",
+      "git_oid": "b829edce7bd1b609d3f0fa27920282da3436c62a",
+      "bytes": 2443,
+      "sha256": "8923071176a09588a23942b29cd3728796bb17836e3f3e6536d148b451e75f84"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/pdf_index.py",
+      "mode": "100644",
+      "git_oid": "d73884e19357ec8d33b16f6ce405adac4b15f19d",
+      "bytes": 2825,
+      "sha256": "767162165a409dca794661abc40eb4649174423ab27c25de0ea9a8cf8bfae5a4"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/reader.py",
+      "mode": "100644",
+      "git_oid": "8a0e1ad9ea7fd1a345aee43cf9bb3513d2b584ff",
+      "bytes": 7345,
+      "sha256": "f0c45c550b78f19f5d5e532dfc71852eb50672a3e55f834a53195852f1d4ec24"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/scheduler.py",
+      "mode": "100644",
+      "git_oid": "8aabc81978eed33b4e38bebabfb63a19857d72af",
+      "bytes": 21942,
+      "sha256": "78e7f39781fddc284b6a24272879f03947dca687789d7fc3460ff93cd225bf41"
+    },
+    {
+      "path": "batch/vendor/document-evidence-agent-v3.2/search_agent/task.py",
+      "mode": "100644",
+      "git_oid": "7c5c5f8f6f0bd780d16616373db5a9483cad3046",
+      "bytes": 6618,
+      "sha256": "c0243a5895d89c58b2d691e3d213c6d9e860bf200a87882246a226bab62672e7"
+    },
+    {
+      "path": "batch/vendor/主动视觉搜索_印章候选覆盖_2026-11-25/routing.py",
+      "mode": "100644",
+      "git_oid": "7856121a0c255339cbd88009e90bf658b093d52b",
+      "bytes": 9384,
+      "sha256": "fa6a7f8b0108098acbbc360e64f17d6f086bb7f2c37b1ceb03891a09a70c089a"
+    },
+    {
+      "path": "batch/vendor/主动视觉搜索_印章候选覆盖_2026-11-25/run.py",
+      "mode": "100644",
+      "git_oid": "1e3f881e6cfc21f9af095f40d35754cf6c210663",
+      "bytes": 9040,
+      "sha256": "9b9bdfb536ae4bd5992bea19c5e8e56bf6ab65892fae5848655c8bc59fdcd3fb"
+    },
+    {
+      "path": "batch/vendor/主动视觉搜索_印章候选覆盖_2026-11-25/setup_paths.py",
+      "mode": "100644",
+      "git_oid": "4157556471afadeff2e6f28488ac82473e7bd5aa",
+      "bytes": 255,
+      "sha256": "96120c9ace309248f375829390b064f50f3d29478b5f105aae37a6577aafd10e"
+    },
+    {
+      "path": "batch/vendor/信函水平日期与底部印章_2026-11-18/dates.py",
+      "mode": "100644",
+      "git_oid": "9c4d4c97df4046215bd130307de908a95c7471b9",
+      "bytes": 3245,
+      "sha256": "e9762b99acb6dc2451565cb267ad1d4e5f6a6f7da8e9242a7924695077d2ff70"
+    },
+    {
+      "path": "batch/vendor/信函水平日期与底部印章_2026-11-18/evaluate.py",
+      "mode": "100644",
+      "git_oid": "0cfbb29288ae2303f7013b42d0e790075969ff02",
+      "bytes": 6434,
+      "sha256": "6b1bf0b10f4018d6e04ad91b65be53710104ba78b093ff5cfa9e1aa513dce0c9"
+    },
+    {
+      "path": "batch/vendor/信函水平日期与底部印章_2026-11-18/letter_search.py",
+      "mode": "100644",
+      "git_oid": "4d0901629896f55ffafc7b01fc8e43c57b8cd5c8",
+      "bytes": 11816,
+      "sha256": "0c2f7f1aa0b43a9ecaba922f1a6c60701ee895b1ca43e1fa842eda08a24dc3c8"
+    },
+    {
+      "path": "batch/vendor/印章定位放大评测_2026-11-17/date_match.py",
+      "mode": "100644",
+      "git_oid": "f46782bf0468189b7c6949df50e12d58970e73c7",
+      "bytes": 1238,
+      "sha256": "22867e32e76ff67047b8e4c5d7571aa79f1e05b8f1db3119c26eba0f4a0b5769"
+    },
+    {
+      "path": "batch/vendor/印章定位放大评测_2026-11-17/edge_scan.py",
+      "mode": "100644",
+      "git_oid": "72491045d9b10e4fe1ac1c67765e3bd2ce905aff",
+      "bytes": 5847,
+      "sha256": "1f2a87d32c370108104e3cb9781d5bd5646fdff22adb5cb499971ba32c5dde25"
+    },
+    {
+      "path": "batch/vendor/印章定位放大评测_2026-11-17/run_scan.py",
+      "mode": "100644",
+      "git_oid": "b9ac06fa8d6caf6adb68f286b11884b5cbdebd19",
+      "bytes": 5576,
+      "sha256": "4c325fd8d42b6d3c9c7f53c85412919cb71750a528a91c82edba344e1bc5a47b"
+    },
+    {
+      "path": "batch/vendor/印章定位放大评测_2026-11-17/stamp_scan.py",
+      "mode": "100644",
+      "git_oid": "7df89dbcebd2140a7e95c8fa7657a5cbc44f96aa",
+      "bytes": 5584,
+      "sha256": "a74a3178faa922a0ee5c778b6137e2acd4079111c53d61349f1d3160b0adcba9"
+    },
+    {
+      "path": "batch/vendor/印章日期修复_2026-11-18/date_repair.py",
+      "mode": "100644",
+      "git_oid": "0d9afa041f500cd8ad9d7c8d311bc172781572ef",
+      "bytes": 4332,
+      "sha256": "12c3f489e2a3c28e2f22570760d1e47aea4ced82b7f486c9c8b6a75caf3cea0a"
+    },
+    {
+      "path": "batch/vendor/印章正文预算复验_2026-11-18/reserved.py",
+      "mode": "100644",
+      "git_oid": "3968c4cc465c4ba77c85973d749339f013c6ccc3",
+      "bytes": 8844,
+      "sha256": "858603d0a43259128521cb0ec351bfb9c35471359a228e25ed9281bcaf7b01bf"
+    },
+    {
+      "path": "batch/vendor/未见历史信函评测_2026-11-18/run.py",
+      "mode": "100644",
+      "git_oid": "db6ae436e05f79d7756e0053c467a3686ff05410",
+      "bytes": 5088,
+      "sha256": "3e647caae98fe72cebc7fe5a12a11615eae5269a5dbda0d0964ce4b13cc732ab"
+    },
+    {
+      "path": "batch/vendor/正文标题优先复读_2026-11-18/heading.py",
+      "mode": "100644",
+      "git_oid": "138626c2dafe69dcb03068559298fe5acff2085f",
+      "bytes": 10647,
+      "sha256": "d5d11040fc5a8598002f7fafe697b2460aa2bc3e7722a3d85d1183e64f9ee014"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/audit.py",
+      "mode": "100644",
+      "git_oid": "49a2a659d6d33284ca517efff0370035eb794b21",
+      "bytes": 7078,
+      "sha256": "2aedcc165f30a1fe1a5031a2ecd54eb8c2ca31e90bec04b52822ce37c76ce604"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/benchmark.py",
+      "mode": "100644",
+      "git_oid": "11b1dc4924e4ca487cc571318f1f897b56d53028",
+      "bytes": 3860,
+      "sha256": "2d5cdfe825fa94528c056c9f36415240a7c0ee29dbdd799a348264b676b7d150"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/evidence.py",
+      "mode": "100644",
+      "git_oid": "30835b8fd6c5130e9f61b240ce41cda457558452",
+      "bytes": 6219,
+      "sha256": "866c539ce7f2b7abafb40f630bc2d71b6937649aad5f8abff36d8c05b4a03cc2"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/imprint.py",
+      "mode": "100644",
+      "git_oid": "a0672f1cbe89999f4cd11acd7b8f8c4fa5ba2904",
+      "bytes": 4527,
+      "sha256": "d31601fd3761f38db5f4ef2f154d6ffdb499af865ccc3480d723a1cf41a94a1c"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/receipt.py",
+      "mode": "100644",
+      "git_oid": "aa50d51c579fa8a757ed2e3b2110e3ff5285e053",
+      "bytes": 19534,
+      "sha256": "a840311cc033dc7b3f8e632ed75a4b87428fa306af05b7850af8af0e6719a145"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/replay.py",
+      "mode": "100644",
+      "git_oid": "f6201c754e82fabeeba1ea4fd8b373b4adad6cbb",
+      "bytes": 2219,
+      "sha256": "015989ab6d0dd1d015c138fc84d0a92361d1ef2cb5be113842f7396c839e2d14"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/reserve/refine.py",
+      "mode": "100644",
+      "git_oid": "d9f3d16ad2616e629584f58a55d15c05d76f1e49",
+      "bytes": 7954,
+      "sha256": "50f27597abfcda5c4e552ff84170a953bdae7c9e6d2d46416acd1888a79ce306"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/runtime.py",
+      "mode": "100644",
+      "git_oid": "05709f1090e1bc7a6aadb2098947ec79cb922fba",
+      "bytes": 517,
+      "sha256": "30670abaf47a0c1d43dbd1950fcd20891ef9664c8233f01cf4116092e14d45c8"
+    },
+    {
+      "path": "batch/vendor/页底印章年份复读_2026-11-18_晚间/search.py",
+      "mode": "100644",
+      "git_oid": "bbd3418380f7e305cea7b560773b873f0a186978",
+      "bytes": 2739,
+      "sha256": "f88f3451257ad8578a59216666b17c84d22b2d69ed7feb7a51a30fa0492a68b5"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/.gitignore",
+      "mode": "100644",
+      "git_oid": "bc397d79d831cf4e0e05c855253b02f5e9a7b755",
+      "bytes": 64,
+      "sha256": "fccf0759d229751d0f7e07be60643332c4945262065d294fe01809ced5821448"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/README.md",
+      "mode": "100644",
+      "git_oid": "5d39f278c81e50dd2e2a878564b5fca4eb376ce5",
+      "bytes": 3675,
+      "sha256": "9d4dc4c781ee1e29fbd9abecdb471cc98ecea99644ddf1aae6e233c1e6833936"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/README.md",
+      "mode": "100644",
+      "git_oid": "5ad5df3c3d6794a949edcedd83824de17a2d2007",
+      "bytes": 2268,
+      "sha256": "2c8f2e816fdbe580c6b634436e63393cb4f3b1a66cb635dac5e0072df09c0967"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflict-task.json",
+      "mode": "100644",
+      "git_oid": "6d3b779edcb87bf026ceb1ff6719ff51c8f4ae2b",
+      "bytes": 119,
+      "sha256": "3dfd5a417532bfd263aa607ade804681c29699497c499bbff32821e639101741"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/manifest.json",
+      "mode": "100644",
+      "git_oid": "f8326b2c14349b89157003e65f44cc88446930c9",
+      "bytes": 1747,
+      "sha256": "b6e540be7c502a897597199dcbbdb5e2e6240246586c22c921a6f13c51354551"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-00.pdf",
+      "mode": "100644",
+      "git_oid": "a17931066c694c51f5c4518e86e9fa68039311a9",
+      "bytes": 2294,
+      "sha256": "d3d748c22c710f41a23bd35a4015843a04eb3c5375a11d818a28a78d6f62b26f"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-01.pdf",
+      "mode": "100644",
+      "git_oid": "fa0887967ff9d531b8dbec58690ef472c887eacd",
+      "bytes": 2151,
+      "sha256": "dec2d1dc14904635c62ebdf097a14409ad294eaa8a23a21667e94acf399d4180"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-02.pdf",
+      "mode": "100644",
+      "git_oid": "5d7b65a43916a02296dd02f246f9f2c4033f8811",
+      "bytes": 2293,
+      "sha256": "13676ebcda0293de5c2249a970e53ee574001ca0c1b085a0bb60fb1fab7cefd8"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-03.pdf",
+      "mode": "100644",
+      "git_oid": "bcce212193bd362dda77ea858bcc0776f0fd46ab",
+      "bytes": 2154,
+      "sha256": "e13af162cdca54a5b87a29f44e286cbd52ed9a60d2eec1ca472d0ec0713fbe9d"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-04.pdf",
+      "mode": "100644",
+      "git_oid": "d2f0fdef897314522b7bd54ccc1a996be4f67610",
+      "bytes": 2294,
+      "sha256": "421aefeb3f1b779d58cf8e088f55bc9d3db7944566756d185db800c4957ccec1"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-05.pdf",
+      "mode": "100644",
+      "git_oid": "2653d61351069d2190d59fb9d87799496ef297a6",
+      "bytes": 2148,
+      "sha256": "bb92814fb1ada5f71e01b0d52b7428a951bb8532fac7d239f9514cafd5d5d813"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-06.pdf",
+      "mode": "100644",
+      "git_oid": "dfaf82b21b8ecec6eb0bd0bffce7b689c0fc04bd",
+      "bytes": 2294,
+      "sha256": "e48ad0e6fdeef5a776747e4fcc2c73b2d638446d90ef554a0f0bc651de729eca"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-07.pdf",
+      "mode": "100644",
+      "git_oid": "d8d30b8de1f9eec4610dafe433e46409cf44e589",
+      "bytes": 2152,
+      "sha256": "e4ba5a9c5bf548abcbec7417ae63e817e2bca749d13c455c9fc27b0de705d7f3"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-08.pdf",
+      "mode": "100644",
+      "git_oid": "863f8b4dcecd7a62e25dd1f8dbed5571d6cc37bb",
+      "bytes": 2292,
+      "sha256": "ba380d6239a430cdf6461700c9af4e550d557c143c67e4bb2002f21de94374fd"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-09.pdf",
+      "mode": "100644",
+      "git_oid": "e3e202dfa29dc1b92c6f2e34a62ea6557830d7cd",
+      "bytes": 2154,
+      "sha256": "c60920f75d98c310f5a6cd8c398e624f23bf8425c59ee9c18e6d34ffddb27287"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-10.pdf",
+      "mode": "100644",
+      "git_oid": "8e51d21dca0528a9d67ea2013760c2cb5ac238bf",
+      "bytes": 2294,
+      "sha256": "813adf3934e9dd371db16f3b457dbef2491e2e9cff072dbfc56e31bc2d24cea3"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/conflicts/register-11.pdf",
+      "mode": "100644",
+      "git_oid": "60e7db91273f7532f02f0d7699807e5ef9012d14",
+      "bytes": 2154,
+      "sha256": "0facde5483e34fe31f61c3c93fcfeb15cade54639b0ab69da2b17e703bd52298"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples.json",
+      "mode": "100644",
+      "git_oid": "dd15424ab610e06fddf3b3789045a7ce6dc08886",
+      "bytes": 1194,
+      "sha256": "3fd2b391e858f875592014743367f55059d483276b411927caefdf52f78918b9"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/manifest.json",
+      "mode": "100644",
+      "git_oid": "61f2ee056c18daa4e0992de86d19fb57bbf917f3",
+      "bytes": 10556,
+      "sha256": "07dcc61d491feea8cd1d93445183ee4190e54785f829be142c1d27f44158a0e0"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-01.jpg",
+      "mode": "100644",
+      "git_oid": "8f13328a8b4c406013c1c07a447596604f4f0c74",
+      "bytes": 245824,
+      "sha256": "603400225bfabc01f80ee967f9c570ba89b99e382762ccfa7bfdd44040a986d9"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-02.jpg",
+      "mode": "100644",
+      "git_oid": "8c7163ef84ee987b2d40de33fd725ed641a48f37",
+      "bytes": 243640,
+      "sha256": "e2083746365bcf594d27fbf2caf97cfca797e4f268eacd61e252e671b73e3f4b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-03.jpg",
+      "mode": "100644",
+      "git_oid": "7048f08d542df7ca47c30826c6ab1babc6e9a9c6",
+      "bytes": 259917,
+      "sha256": "2a2fea3e7bbb9bd88785a6d9936cb8784a0ad8c8217780bb63133e702369f03a"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-04.jpg",
+      "mode": "100644",
+      "git_oid": "e07085afc10e3053bc7bd0938bedf4e0036d4197",
+      "bytes": 251517,
+      "sha256": "d9df25aaefd4316a97878013e14f196a1d4174abe19fad664cb4996dd64d9277"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-05.jpg",
+      "mode": "100644",
+      "git_oid": "23d846026d6fb8585cf2ee32009d892ce868b51e",
+      "bytes": 235862,
+      "sha256": "9239cfcc1bbca44d06a3d8c4ff1c9b3024d78c5023c7867fd5831bc3e4537c9b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/examples/sample-06.jpg",
+      "mode": "100644",
+      "git_oid": "ecb2030fe7997f7109bf02033a6728a9bfec04a9",
+      "bytes": 251638,
+      "sha256": "5805f17c16f7113836bb03db1640218e5b551f01ba8455c040275a17b115426c"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/fonts/LICENSE_LIBERATION",
+      "mode": "100644",
+      "git_oid": "aba73e8a403084a93a245ca00e4a0db007886e0a",
+      "bytes": 4414,
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/fonts/LiberationSans-Bold.ttf",
+      "mode": "100644",
+      "git_oid": "ee2371540417ffbc652745b059effa260430179f",
+      "bytes": 137052,
+      "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/fonts/LiberationSans-Italic.ttf",
+      "mode": "100644",
+      "git_oid": "0cf61263494608cbf1fccecce606bc01a247d1e4",
+      "bytes": 162036,
+      "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/fonts/LiberationSans-Regular.ttf",
+      "mode": "100644",
+      "git_oid": "366d1489cdde3523e488ed1ee85583618fb0c120",
+      "bytes": 139512,
+      "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/hubble-task.json",
+      "mode": "100644",
+      "git_oid": "9086a11990fddd5d448f2cd28d268176f570b8d3",
+      "bytes": 213,
+      "sha256": "d90e1e17049972f02155ad041b9697826559570ca8d5762b349e7f78344d150b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/ocr/LICENSE.txt",
+      "mode": "100644",
+      "git_oid": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/ocr/SOURCE.json",
+      "mode": "100644",
+      "git_oid": "51aaa24b66c0d6b7e33d4349b6c939eb0fa1177b",
+      "bytes": 328,
+      "sha256": "eb912dcb197dbb27ce2ae3ce4475499dc5a30812b2ab3f3dc661da9d11b9d391"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/ocr/eng.traineddata",
+      "mode": "100644",
+      "git_oid": "bbef4675053b5b468cdb477053e28b1c698ba08e",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/ranker.json",
+      "mode": "100644",
+      "git_oid": "24bd1fb62ff56f50a51ff8e93ce86a43b84be875",
+      "bytes": 5018,
+      "sha256": "7faca43679c37401e9f4aef4324961a97182fc593e85080542e582184bddce3b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/data/scoped-task.json",
+      "mode": "100644",
+      "git_oid": "f738a3e8d58e6c638c57fdea10cc59b30c512653",
+      "bytes": 163,
+      "sha256": "bdc8f7e30e0395f9a3f984896184c0fac2882e3e552b23eaea9ba77638a6ee61"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/docs/3.1设计与实验.md",
+      "mode": "100644",
+      "git_oid": "6ca89ea46921c6b6cfc3441f9888e42de2caf942",
+      "bytes": 4592,
+      "sha256": "01fadaebfb219ee1156b04ddcedbc5253770bc89192c72d6c279f96ceb21a9b8"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/docs/3.2纯图像评测.md",
+      "mode": "100644",
+      "git_oid": "9832f37da60730a69ce6aec641e268b328001ad6",
+      "bytes": 3754,
+      "sha256": "f0e5c7ec19e507748c742f58e573394a869ab174ecd81d72333065e6b21e89dc"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/docs/从初版到3.0.md",
+      "mode": "100644",
+      "git_oid": "c05d38e9d3f3b45c527bbcc28bb1032ad649d658",
+      "bytes": 3683,
+      "sha256": "7394afd2e4f52e022a9f9ae4c36b72e3493460a6c21a0d75b0efd3627e747714"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/docs/评测与失败分析.md",
+      "mode": "100644",
+      "git_oid": "d1ed02a2a33ffcc37da9860da76e61ca89af0550",
+      "bytes": 5201,
+      "sha256": "9f21b08a3e0939a6261a847bc052dab7a0df513842be7e984563ceade1fe8235"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/package.json",
+      "mode": "100644",
+      "git_oid": "dd7614c259c001836fb019f760f48e492debec72",
+      "bytes": 187,
+      "sha256": "c0e6c7f431f000efa11921e31f0fa341f95b1f53664bdd0cadeab536d8ffe0cf"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/requirements.txt",
+      "mode": "100644",
+      "git_oid": "859513da8681fe3ef61d0253c0d18c745798bcd5",
+      "bytes": 46,
+      "sha256": "afa2f7723354f5056bf9b870673e9ccdc025818c6c93b141a43e215fbd997185"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/audited-public.json",
+      "mode": "100644",
+      "git_oid": "a147e05bd86f3cea424bd728e01076c5a1d4bcd0",
+      "bytes": 402687,
+      "sha256": "6fa872eaee11cc6d72a918404a8ba5761b82bd09f1bcf96570dc308bbcb71f51"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/conflict-example.json",
+      "mode": "100644",
+      "git_oid": "eb08277b67bdfae08c266cc829fdae43baaede25",
+      "bytes": 2774,
+      "sha256": "7111a9d87e11e42e3881ca656fc2fbeae1b5fc2904a5ec8407c3306ca7a77c18"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/conflicts.json",
+      "mode": "100644",
+      "git_oid": "c99aafc4881eb3b0a258218dbc8b25815b7b8125",
+      "bytes": 149044,
+      "sha256": "751616fb9aae9d2e7fd1b9ed004c0969cf5c8e1f27aec9ddb3f161802a223bb9"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/development.json",
+      "mode": "100644",
+      "git_oid": "30dcb6476e216d4cb2bab48d24a0e9ad444a1faf",
+      "bytes": 4290493,
+      "sha256": "0a1ab02097cbcfc2bf01af813b94c08154a6e906b33fb51983cf46e98c4ed8d5"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/heldout.json",
+      "mode": "100644",
+      "git_oid": "8ce1ed1f548d97fefcbb28de507ebe8441745a2f",
+      "bytes": 550952,
+      "sha256": "e94adb8a02d4a13bd82cf13534661300c6037436bbdc6572183645c63adddae7"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/hubble-distance.json",
+      "mode": "100644",
+      "git_oid": "51b961689f05000d79f14ba79d2f19da1434ec2e",
+      "bytes": 2717,
+      "sha256": "916ff4452927734f30d503ed8aeeed02c1fdb5a52dc38e358072f4390702b428"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/missing-evidence.json",
+      "mode": "100644",
+      "git_oid": "56ab733ec16c68d34cc7868adcfb932ce2a483d8",
+      "bytes": 2831,
+      "sha256": "290e960dd4dd69850a4564a7971fe91a5d64da4fd90a630e3c267f4aac414b51"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/mixed-sources.json",
+      "mode": "100644",
+      "git_oid": "ef9001c31d1001ad33b6e4c1e7bd790d70d69937",
+      "bytes": 2691,
+      "sha256": "b011831bc07e68ccfdbf5751cca4c4edbf7c352c37eb0dbcc28fa36ab8ee053e"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/operations-difference.json",
+      "mode": "100644",
+      "git_oid": "f03a7bb9d4541c2ace0dd00f5426b96cc6a1a0d2",
+      "bytes": 5452,
+      "sha256": "857674d077ec7df8d0d815f2532ceca1b2334e568197d85e658136411aa1c932"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/public-images.json",
+      "mode": "100644",
+      "git_oid": "34d9433ceeac4754aba566c61d610a0f3e68dd6e",
+      "bytes": 2637943,
+      "sha256": "0633505672ff1e0e7dc36ccb9648b66d35f0bd35c09e12c61ef56f8490c3a01b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/public-pdf.json",
+      "mode": "100644",
+      "git_oid": "1e76fd0e9f3756fee1e0c08653d0a1efc6d3cc6e",
+      "bytes": 1218028,
+      "sha256": "9ad9956ce785604fb15499a3510c9974418394233b4b1677befaa5e9f5096d7b"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/release-sha256.json",
+      "mode": "100644",
+      "git_oid": "e7c5e4b4532fb8938315a3b22776977c548314bc",
+      "bytes": 11476,
+      "sha256": "77a7630ab9c65ec8507ceb7994b20d2794e64e3e6e9d9eed1dde79bf25eb2dde"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/resolved-example.json",
+      "mode": "100644",
+      "git_oid": "36b36623545f108b3af4b9fe8a855fb1742a4a90",
+      "bytes": 2306,
+      "sha256": "c235a9598a2b08df94a730cbb7d8534758ab6405a94e95fbbb4945648a001e12"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/scan-public-images.json",
+      "mode": "100644",
+      "git_oid": "1a0c49d4bd7db0507598af940d1c7ca2361d8267",
+      "bytes": 437676,
+      "sha256": "e436d33c5d8444b30587bdfda55137cb3680dbc7767b83aca28e0bd90bf7f199"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/scan-public.json",
+      "mode": "100644",
+      "git_oid": "189eb9dc93b5d07d6f3a4e00194ed97f8a19f1e5",
+      "bytes": 303230,
+      "sha256": "029886ce2e5fa8b57f465e073a6b17575f2fbcb0f3b654a46a6fa88ef3db1fc2"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/synthetic.json",
+      "mode": "100644",
+      "git_oid": "f839c12ad93ee36d8f1887bf51fa9e408867db80",
+      "bytes": 7182898,
+      "sha256": "ef15ec30e8f6238c965c230736325c4a02dd0bd5b40e208a6e06ff1d62636ac3"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/verification-3.2.json",
+      "mode": "100644",
+      "git_oid": "64be44df1b69616aeb222e42b115ce2f95af586a",
+      "bytes": 167,
+      "sha256": "55c7ed8e7ec4c3d3266e126820e43d0628b46949cac93c999312e70f384d3c50"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/verification-v3.json",
+      "mode": "100644",
+      "git_oid": "f1662ebee5af7e78765795f28adf1fff6957982b",
+      "bytes": 1067,
+      "sha256": "826e5583c201277288a78b6dbaa2adcc9bcfbf9ad61d905b780760a127ef9187"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/results/verification.json",
+      "mode": "100644",
+      "git_oid": "97db03c79142c803a9a97e9c3cda29ba8faddb57",
+      "bytes": 365,
+      "sha256": "520bd4941dc96cf84ac411510394deee63195bf2fc04674949074df30d3fa844"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/run.sh",
+      "mode": "100755",
+      "git_oid": "5091a98dabe979c768ef05f49bf6bec1ea5fb82f",
+      "bytes": 608,
+      "sha256": "e418477c464f2be81bed6bc68c5ef10f236efe4b3d7b0dd0ab1f21b92edae570"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/__init__.py",
+      "mode": "100644",
+      "git_oid": "8b5d7f65ba5e57c454089815a749657c571eb3ca",
+      "bytes": 51,
+      "sha256": "f56c4ace82a7017280cbe92f896f51f4745d9e7ab8567dc5412cc190e42696ce"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/__main__.py",
+      "mode": "100644",
+      "git_oid": "b7539822383170bca531c367a16c060abc7477e8",
+      "bytes": 7150,
+      "sha256": "bfe9d36e3191aaf395170c51d4f55b475f8b9f5cb2e6aca117f5cdf1742886df"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/audit.py",
+      "mode": "100644",
+      "git_oid": "7b182a0137cd7abbfc8d043e0b9f895ab027f22d",
+      "bytes": 4611,
+      "sha256": "30258ba5f39e6f6313fac367c4dd8a262488235e4138672f7b081780d8c3e6db"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/core.py",
+      "mode": "100644",
+      "git_oid": "415b80713144a7b36996274124f5450d8c304ba7",
+      "bytes": 7535,
+      "sha256": "069a4d9b86eb766fd854a3e7cfbf6e2aa9f4086e7796aa1dd3ccdff1dc2cafc8"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/corpus.py",
+      "mode": "100644",
+      "git_oid": "bd6135c324e8650b5f3844bb58f74dcc738a30af",
+      "bytes": 11877,
+      "sha256": "61d4026483d6b91729db347a0643ee2c9658ffefc5a91c662e97aec721231076"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/documents.py",
+      "mode": "100644",
+      "git_oid": "c0e4223472dd128f55b2dc95d4df0d53a4c233e4",
+      "bytes": 6364,
+      "sha256": "896804a09fd5050f681885c114d6bdf0416e34cce5ec8640eb503745b612365f"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/evaluation.py",
+      "mode": "100644",
+      "git_oid": "b4f9c23d9d06dad2d255e4ec89b2069ffb13a5ef",
+      "bytes": 7794,
+      "sha256": "e9f8c1e2079c88b4c6965bd9572b3a2412e19ad4fbacc9f828c0d3ef97c71eb0"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/ocr.cjs",
+      "mode": "100644",
+      "git_oid": "b829edce7bd1b609d3f0fa27920282da3436c62a",
+      "bytes": 2443,
+      "sha256": "8923071176a09588a23942b29cd3728796bb17836e3f3e6536d148b451e75f84"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/pdf_index.py",
+      "mode": "100644",
+      "git_oid": "d73884e19357ec8d33b16f6ce405adac4b15f19d",
+      "bytes": 2825,
+      "sha256": "767162165a409dca794661abc40eb4649174423ab27c25de0ea9a8cf8bfae5a4"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/ranker.py",
+      "mode": "100644",
+      "git_oid": "b3cb7a805ac2ac0c8878196815326f073a03a18a",
+      "bytes": 5192,
+      "sha256": "e42823300994417476aeace2fc01ef3aff740178da756d0e756c0791cba8ad8c"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/reader.py",
+      "mode": "100644",
+      "git_oid": "8a0e1ad9ea7fd1a345aee43cf9bb3513d2b584ff",
+      "bytes": 7345,
+      "sha256": "f0c45c550b78f19f5d5e532dfc71852eb50672a3e55f834a53195852f1d4ec24"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/scheduler.py",
+      "mode": "100644",
+      "git_oid": "8aabc81978eed33b4e38bebabfb63a19857d72af",
+      "bytes": 21942,
+      "sha256": "78e7f39781fddc284b6a24272879f03947dca687789d7fc3460ff93cd225bf41"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/static/app.js",
+      "mode": "100644",
+      "git_oid": "835ded100426b7ca7e5a051aa2f32e3f689fb286",
+      "bytes": 12400,
+      "sha256": "9278238806a9ce85240b8d7576d878cee0d80f18d7438b9efa870286b449d69d"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/static/index.html",
+      "mode": "100644",
+      "git_oid": "786bf109542fd7ca94c1d5830c6e517af1dbc5cc",
+      "bytes": 7534,
+      "sha256": "937ba2b07d181d91556aec41fec4b11e493d1b71649fc85dc6a67262f6b759f6"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/static/style.css",
+      "mode": "100644",
+      "git_oid": "3dbde358038e9fe149b3f51cb9fd0efb31f76157",
+      "bytes": 7866,
+      "sha256": "96e4f9c699d0b58720a57b10d95e4cf48913a067bd2e5d1dd27e0c27f4903303"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/task.py",
+      "mode": "100644",
+      "git_oid": "7c5c5f8f6f0bd780d16616373db5a9483cad3046",
+      "bytes": 6618,
+      "sha256": "c0243a5895d89c58b2d691e3d213c6d9e860bf200a87882246a226bab62672e7"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/search_agent/webapp.py",
+      "mode": "100644",
+      "git_oid": "e8582cf6a0bef4b7b6fa6e896b8243ad59e803b2",
+      "bytes": 7069,
+      "sha256": "163e4afff0a6dd8786d42aac83a4f4a23bb60c69fb0dc58cd3151090db2302cc"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tests/test_audit.py",
+      "mode": "100644",
+      "git_oid": "565465a629aabbaa337df048e049fbd75c1d7adf",
+      "bytes": 4059,
+      "sha256": "cf32e2fa917df87442cbb4f990562331a86f7963a7f055642fcfebaea944323f"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tests/test_pipeline.py",
+      "mode": "100644",
+      "git_oid": "344fc8ef2637cee76d69d5a1ac239b0dd9620b3d",
+      "bytes": 9144,
+      "sha256": "4d9c03128cb26e67194fce9ff2e485050ccb1aad8d145e11034b5e6c0e3ba61f"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tests/test_reader_failure.py",
+      "mode": "100644",
+      "git_oid": "a152266d90b36b389789ef81bd48677b9111f05e",
+      "bytes": 956,
+      "sha256": "41b83036390a9cc735163cd69e689f3247428eb3afe0abb73b204b49bcfdde76"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tools/build_conflict_fixtures.py",
+      "mode": "100644",
+      "git_oid": "614d01456e6744efca8f2ff2785d46590107d426",
+      "bytes": 1492,
+      "sha256": "f8055fb78c5bc940de8610f99894ee0a0c232d4e5d4888201b7a23ff50565754"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tools/build_fixtures.py",
+      "mode": "100644",
+      "git_oid": "bd471ef6dcb478fefd49cb3cfdcb1bed6f60f1a3",
+      "bytes": 14542,
+      "sha256": "747c7ec7780863fe9d3c1dec534452950fa47a73ba30413df79a0ccd61f31eb6"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tools/check_conflicts.py",
+      "mode": "100644",
+      "git_oid": "15bfa0451b29053f006c2ad22f5fb3fd36d387fc",
+      "bytes": 2534,
+      "sha256": "3c60d022ba17f9b347ab80489c359673c0df36f8c1abb17a04b22af22311e0a2"
+    },
+    {
+      "path": "outputs/document-evidence-agent-v3.2/tools/eval_scan.py",
+      "mode": "100644",
+      "git_oid": "85fddc39e22492c3ef5be7ad1721bf78fd12eaf0",
+      "bytes": 4550,
+      "sha256": "ee7d35e46d20eabe079219e1b7883a9ccdac8a58804899e2b0301e7700f24acc"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/README.md",
+      "mode": "100644",
+      "git_oid": "5027c46d0e969d6ab0f053b83b2f047cf97f5f69",
+      "bytes": 7692,
+      "sha256": "f625cbe5e4f992558aca11d94256d39c18c3688cb4337f8e4447a689841a443a"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/data/segal-original.pdf",
+      "mode": "100644",
+      "git_oid": "0b39c39bca1d0519a919693ea236643fa136e35d",
+      "bytes": 2855332,
+      "sha256": "6e4cac6ee8536253591f4d1a28e6848eb95b8ac461b9b27ba20ef83944eb104e"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/data/segal.png",
+      "mode": "100644",
+      "git_oid": "335489f0c49b89f44c22fc7e907e8ecc2ef815d5",
+      "bytes": 366685,
+      "sha256": "4c63b33a2714ec0e33dc38a1446bdf47a320a7509cc40b86387498f4f4b6109a"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/data/younger-original.pdf",
+      "mode": "100644",
+      "git_oid": "7193a6c75d6d3b069898774a1ca2f2e841ac107d",
+      "bytes": 1397315,
+      "sha256": "ca63cb3d26ba168eadc0ca401391232c8cdbbc7494583fa715dc44c67d8bff0e"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/data/younger.png",
+      "mode": "100644",
+      "git_oid": "2c662965b5287b53c2eab69cca9b50eb88c9f5f0",
+      "bytes": 140894,
+      "sha256": "e484b5eb35a23b3e5ce35646ad80f6eeb3445f32592f08d784c900e7d6cca8f3"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/delivery-checks.json",
+      "mode": "100644",
+      "git_oid": "5a065338d4fa05921b4bc7fa7b6c58c282bae023",
+      "bytes": 321,
+      "sha256": "61db7f3da51b760660757941d224d9426dfe64c92e7966bf8b0c810b0595deba"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/delivery.sha256",
+      "mode": "100644",
+      "git_oid": "5827d7abec6c4fdef6f05a22bddcaea332872d4d",
+      "bytes": 1168,
+      "sha256": "2a3e90f149fc72a5f75e0d11122ff0ecaed25e271d40b18b9ada080010bab7d9"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/demo-griffith.json",
+      "mode": "100644",
+      "git_oid": "0fd9ed1f9bbf0385e622150877073df9bf393ef0",
+      "bytes": 74986,
+      "sha256": "1d5bb3ff22d21dae24d13718eb651088ec3a6c90bd7a60a9b1b041a4cb777433"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "09c0f0be9606061e463604a1d5007eda20bff919",
+      "bytes": 21,
+      "sha256": "ca1fdcb581a594fbd94b769cb6fbf15273155a36a8c121ef9ce37fa1d18775bd"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout-replay.json",
+      "mode": "100644",
+      "git_oid": "c8bfef3ba3cbd2046eb1a44d826b8ab5e59157c5",
+      "bytes": 147,
+      "sha256": "6d0e1b38b5ffca275f8e03643b0ee969d207ff6578e6cb6e139a342a63041534"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout-results.json",
+      "mode": "100644",
+      "git_oid": "da0eec5731fe703903dfbbc41e589fdbf42d827c",
+      "bytes": 1357259,
+      "sha256": "f8566d0d2356fee38077206bd52fc14ac4d9fa932eff58b4598870aea666879d"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout.json",
+      "mode": "100644",
+      "git_oid": "7241e5f0f448fe6a083bcf4f70ede5b36af8299d",
+      "bytes": 2744,
+      "sha256": "4fb4fe2feb3e822a7abb4c16168a57cc93cd9e1505ac20a24d1350f3ea6ba3bc"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout.sha256",
+      "mode": "100644",
+      "git_oid": "147055a6b03e99773ceb33775aae33cba94c30ff",
+      "bytes": 793,
+      "sha256": "b08eb653b91d49b7352af52073199c64c0331a0948df7f8b012d4141fcf20747"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/holdout.tsv",
+      "mode": "100644",
+      "git_oid": "06f27b5a06ac7549c041c2831305c015ab3fecfb",
+      "bytes": 678,
+      "sha256": "65d9779a3d13206d661511275064630641ff8c69d2a128b9e2621b0f59909a37"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/labels.png",
+      "mode": "100644",
+      "git_oid": "f65d0939413e5aa2049ef7fa245f5e02b93551b6",
+      "bytes": 73597,
+      "sha256": "359b260cf516a041efaad1d25885f2e9b23756d04f6ed797278b105f71f8d09f"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/policy-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "9dc79a030148ba392ed65c1a470c224fc7927419",
+      "bytes": 21,
+      "sha256": "09caaaee23b030e8b3cc5fcdd8f18e56a22f0384efa0d7c22a85720de161e3e5"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/policy.sha256",
+      "mode": "100644",
+      "git_oid": "815490027ce9f2ffc941516e9ed63b8bf5b446f0",
+      "bytes": 642,
+      "sha256": "15b239fee777e7c908a4363d25bfd781a1fc6e6bf4e448b17af85d33b5867ef3"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/prepare.py",
+      "mode": "100644",
+      "git_oid": "93b591aa6b18391e2e8e3357304231c3e08cfdfc",
+      "bytes": 3380,
+      "sha256": "63cb5242b8ba51ac5e658f52759befd20426d2c204dc72285667e49f3f20d35e"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/protocol.md",
+      "mode": "100644",
+      "git_oid": "b53a163039dd1cf48f39e92435d573b141687e93",
+      "bytes": 1546,
+      "sha256": "273a2c6b2c0d2f1dd578f8ab6084f46d3418ec3da992c8e53a125f788468c682"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/regression-replay.json",
+      "mode": "100644",
+      "git_oid": "028d0d851de77bd1b1c48afeed9f34f5f6e19f9c",
+      "bytes": 149,
+      "sha256": "d099a2bcc7a4f3545bfca04ac2d469aa07d4f321a69cb3529ea02e3e0f979663"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/regression.json",
+      "mode": "100644",
+      "git_oid": "83a8e51c4114f79d17574cff663468c3aed5481f",
+      "bytes": 2779628,
+      "sha256": "c75136c7058c5f57425e946d914e86c31bda3d43bee75c26a7a320f2c9fa4b8e"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/regression.tsv",
+      "mode": "100644",
+      "git_oid": "4016a503ed7dcee05eccea7bfc7724a48b6fbc74",
+      "bytes": 1885,
+      "sha256": "4dfea7429071eaed225e52a7716e83d57f16821cc78916f67ee2958187327f69"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/reproduce.sh",
+      "mode": "100755",
+      "git_oid": "961210e1481f6cf682bdf29515598608cc0d45ef",
+      "bytes": 697,
+      "sha256": "387fcc40c68e3d02366b9278947ac1426e3aec6410ddf640531b86ba9e601fa4"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/routing.py",
+      "mode": "100644",
+      "git_oid": "7856121a0c255339cbd88009e90bf658b093d52b",
+      "bytes": 9384,
+      "sha256": "fa6a7f8b0108098acbbc360e64f17d6f086bb7f2c37b1ceb03891a09a70c089a"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/run.py",
+      "mode": "100644",
+      "git_oid": "1e3f881e6cfc21f9af095f40d35754cf6c210663",
+      "bytes": 9040,
+      "sha256": "9b9bdfb536ae4bd5992bea19c5e8e56bf6ab65892fae5848655c8bc59fdcd3fb"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/run.sh",
+      "mode": "100755",
+      "git_oid": "aec5ed78f71ab1e49a5327bbed9826c044a301d5",
+      "bytes": 571,
+      "sha256": "9dbd86a13a198afe717f7fabd2091cf8e6a7892571600b702cc0ffc425d6446f"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/setup_paths.py",
+      "mode": "100644",
+      "git_oid": "4157556471afadeff2e6f28488ac82473e7bd5aa",
+      "bytes": 255,
+      "sha256": "96120c9ace309248f375829390b064f50f3d29478b5f105aae37a6577aafd10e"
+    },
+    {
+      "path": "outputs/主动视觉搜索_印章候选覆盖_2026-11-25/source-audit.json",
+      "mode": "100644",
+      "git_oid": "bd273583929cf1eb833712f5ad02734754e92cc1",
+      "bytes": 406,
+      "sha256": "ea6226ca6960e0d0c7f36dc1bfdefb3813001031a6daaeaab5845f74331ea6f5"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/README.md",
+      "mode": "100644",
+      "git_oid": "558b0b217aba2d8fd3dadafa1b622d9e28110733",
+      "bytes": 7456,
+      "sha256": "07e4dc62b1bb6eb57cedc9d974f0985bc72cd9b2658ee66212552f771fb29e72"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/annotation-views/diggs-contact.jpg",
+      "mode": "100644",
+      "git_oid": "0cf5ff196c7d77850a76078e8ef3fc5ee1df7822",
+      "bytes": 318752,
+      "sha256": "c6b9066ac001531e67ec6af4033231a4ef60ec154cb2905f45ab251bb497c13d"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/annotation-views/diggs-stamps.png",
+      "mode": "100644",
+      "git_oid": "5392c083aa272f71ba506b1c1d22caaf5572f272",
+      "bytes": 12822,
+      "sha256": "43fb4474eb3d492d30d2fcc2a18f999743f4cb1d11774ebbdc03778719c4b41b"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/annotation-views/nixon-contact.jpg",
+      "mode": "100644",
+      "git_oid": "40549e2d0ba664c9d28e6328030828efad4ae369",
+      "bytes": 209146,
+      "sha256": "c9b77b983ee92655e8239ebb9b715a6a11211cba600947a790ee55992a604138"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/compatibility.py",
+      "mode": "100644",
+      "git_oid": "6c0d18a9c6739347262039d25706d7256be15503",
+      "bytes": 3207,
+      "sha256": "36fed35f1db098c5c7e5cea988aacb3dbd7e77f7dd6427a2504f72964d5589e3"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/data/diggs-original.pdf",
+      "mode": "100644",
+      "git_oid": "5ea014764d9fb4560b67b4e7a7c2cc0f62dd4543",
+      "bytes": 4147912,
+      "sha256": "bc704583f6599375e2a4bf3efc9b4446290255b20ed185299383e4885b527a5c"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/data/diggs.png",
+      "mode": "100644",
+      "git_oid": "6df14ca552cb6cf243cfe6b5c806d942b9f7bbe2",
+      "bytes": 278217,
+      "sha256": "0037e7b0d176ee352230aafc9c68316e4a8c0eb0078bef47d3926635d4cea168"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/data/nixon-original.pdf",
+      "mode": "100644",
+      "git_oid": "4670cdb13f3c00b6e194d4f019c8380b5709d95f",
+      "bytes": 1892563,
+      "sha256": "b50452c9f602504dc167c7c7539afa13e330fdf3915dea9ce0a68c86d71aab34"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/data/nixon.png",
+      "mode": "100644",
+      "git_oid": "8cd3906a220144b7e71a99269c9b8e29bcb9d7f8",
+      "bytes": 7182896,
+      "sha256": "2a3ffde2c37d29f1d53b33f54e07e2a99dcf7446abc5643da59976cc3e45a9ce"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/dates.py",
+      "mode": "100644",
+      "git_oid": "9c4d4c97df4046215bd130307de908a95c7471b9",
+      "bytes": 3245,
+      "sha256": "e9762b99acb6dc2451565cb267ad1d4e5f6a6f7da8e9242a7924695077d2ff70"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/design.md",
+      "mode": "100644",
+      "git_oid": "757658210e330ad2dc59e6da1197f17ca6a2957f",
+      "bytes": 1977,
+      "sha256": "b8ff4aae174d9e35bfb0dffb8c0ff9907f38e6df2a9d82397e2eafa11c7647de"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/dev.json",
+      "mode": "100644",
+      "git_oid": "69a2b86f578000e0fee449d7f582e1d6b7d1d2fc",
+      "bytes": 1685735,
+      "sha256": "8c96468c79e06435addc0cdcb5489a45c154c1a7b688e061e25241c572927834"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/development-history/first-cli-example.json",
+      "mode": "100644",
+      "git_oid": "509cdb0fc1291fbb037c881d1be581e8b2baa13d",
+      "bytes": 3851,
+      "sha256": "f1dcad32bd0ba6109cfc48bc86579514c4394d4626f4f1e8ed2e307ee0558889"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/development-history/first-trial.json",
+      "mode": "100644",
+      "git_oid": "ca2ecc2729f3c47cd9fc2f2bdf51d75f9f814c20",
+      "bytes": 1641082,
+      "sha256": "9983fc3b3d5368f480e073e5fb7d8409b8cb409cb0d9c2c7ca444c52a5d446f8"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/development-history/second-trial.json",
+      "mode": "100644",
+      "git_oid": "b1d4e0398af2517d4646b11b4b413d93dcc9ba56",
+      "bytes": 1638493,
+      "sha256": "7d83f760d2729fec4cec853d224801442f6a03a896e7de8730f0baccc150133c"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/development-rows.tsv",
+      "mode": "100644",
+      "git_oid": "58d7ffac98ed9e64dc1b6ccfb39c2dee09f9de22",
+      "bytes": 3119,
+      "sha256": "f4cb3358ce8ca50fdd54f13e58eecb43b0147e3ee149a074fd17fcb78f9de3cf"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/development-summary.tsv",
+      "mode": "100644",
+      "git_oid": "b0ae9c62068e2783b937eeaa6552b73147f0d272",
+      "bytes": 659,
+      "sha256": "7c5c71081abb559c19c5ffb129087725488fe3866acadb51a102cf391ed257a1"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/evaluate.py",
+      "mode": "100644",
+      "git_oid": "0cfbb29288ae2303f7013b42d0e790075969ff02",
+      "bytes": 6434,
+      "sha256": "6b1bf0b10f4018d6e04ad91b65be53710104ba78b093ff5cfa9e1aa513dce0c9"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/example.json",
+      "mode": "100644",
+      "git_oid": "fad79afd959ce3536cd936f4bbf1c1f8f5799bec",
+      "bytes": 3884,
+      "sha256": "e0afda717f369762a6260a51404453f24e029372989de1f9cff5083dce97537c"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/heldout-results.json",
+      "mode": "100644",
+      "git_oid": "2f70e178b484de29f132b836fc87eb1e4bdf0dc5",
+      "bytes": 1123229,
+      "sha256": "e845c6f5d2ff6c935589cd5aaedad69dd29c1a0f77d11cb74ce23282d19c9cd4"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/heldout-rows.tsv",
+      "mode": "100644",
+      "git_oid": "2f8c3c58fd2eb04d4aeed274ea4a773c4f5a050a",
+      "bytes": 2503,
+      "sha256": "de18cc4b0c290444400c2fb0f8577abf8c9b6e7f43318f635ed83753feb19fea"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/heldout-summary.tsv",
+      "mode": "100644",
+      "git_oid": "79fb62a811479921b5e2e4c3000b61b06fb35439",
+      "bytes": 649,
+      "sha256": "1654680145d422ec3b99b565ec125c37d551d5318573d20b9378218148b78d52"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/heldout.py",
+      "mode": "100644",
+      "git_oid": "87a4557323556c090cca62f60965025a7b8b89ee",
+      "bytes": 1377,
+      "sha256": "40f92600304cd5c5217500264104987ec895a3a47f470fb3c690c06252a20e36"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/holdout-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "6e801ba3c91e1b06dfa6d59513df9babf16fada6",
+      "bytes": 21,
+      "sha256": "93cbe13cea8c598d8baf8efe87cef9454f6bd7290032d8356b963dc4bca96e4d"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/holdout.json",
+      "mode": "100644",
+      "git_oid": "f1e13446960b329415b8956b6deb7267dc4a9774",
+      "bytes": 3624,
+      "sha256": "3de61330197a547c996cdba3d09ec996ca456e16060dbc2ac6ad0747643cf878"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/holdout.sha256",
+      "mode": "100644",
+      "git_oid": "bf0926809bee8f0853ad242b3519872945e0b528",
+      "bytes": 659,
+      "sha256": "6808ea454afab00c1583b6086a137de5713911fe23dcc2ba2f3a3c9b1466c8bc"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/legacy-controls.json",
+      "mode": "100644",
+      "git_oid": "ec6283596bf67cbe1f0b30a105054e3086ded5a0",
+      "bytes": 841715,
+      "sha256": "a90d34588abbae0cdc9ffa36c08ca0c1ee576cbb4896fc9440bb8a26c9a6a54c"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/letter_search.py",
+      "mode": "100644",
+      "git_oid": "4d0901629896f55ffafc7b01fc8e43c57b8cd5c8",
+      "bytes": 11816,
+      "sha256": "0c2f7f1aa0b43a9ecaba922f1a6c60701ee895b1ca43e1fa842eda08a24dc3c8"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/manual-labels.jpg",
+      "mode": "100644",
+      "git_oid": "bcaa19e1a8703b3d6efb85733816b7f818d37b08",
+      "bytes": 141207,
+      "sha256": "02a2f032736a0d23947914b0190dd6433b7bbb132ef2a737427f5b0f703ff66f"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/old-policy-example.json",
+      "mode": "100644",
+      "git_oid": "66605737634e26dbb851ab38100dfaa2067fc5e5",
+      "bytes": 315576,
+      "sha256": "1c9016dc7029d0719ea003670002b5e5899819d5263be5b33abe978aea8330a9"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/policy-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "1184c481daca3ca406b52fe016f93c4016ece9b0",
+      "bytes": 21,
+      "sha256": "fb52d168fb7b47e117909250c879881b25bfb4af6be0467cf81677d890ae7396"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/policy.sha256",
+      "mode": "100644",
+      "git_oid": "79d2ac811288caad83bc9ff350fd921724f3f955",
+      "bytes": 2371,
+      "sha256": "d8a5ca70e4880f73e9b9cb76bbfbf008c7405e202bf77e518e6e1db0bb85da1a"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/prepare.py",
+      "mode": "100644",
+      "git_oid": "54cd872909c51dc90bf9ac7f0e710109ce58ee67",
+      "bytes": 1306,
+      "sha256": "eaa83788ef2ff088afc9f1facf02cedebefe3ad07dba1c10db250db9fb0a2d17"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/repeat.json",
+      "mode": "100644",
+      "git_oid": "02b39397678c95450da64d2aac31c17f2508ab27",
+      "bytes": 1123227,
+      "sha256": "c0c8ed649ed2b5f38fb1af95225dc9058a97d528638782afa76bbc48eafa65e5"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/search.py",
+      "mode": "100644",
+      "git_oid": "adebafc6925a9e61c39d5b91c61184db39a8f71c",
+      "bytes": 2306,
+      "sha256": "36ce6376e7189bcd56742a87cbc15edeca6ab65366628d324d1f813a64f78ece"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/summarize.py",
+      "mode": "100644",
+      "git_oid": "90b9efad7b47c0e0f36b96372f33f1c68a927721",
+      "bytes": 2775,
+      "sha256": "d8cbc92ffd5a2e3827452591e1206fd3169df309a3dd71f028649403ffa44f78"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/test_dates.py",
+      "mode": "100644",
+      "git_oid": "0797fe87519e901a8a2a6143590dfad1a1f44dd3",
+      "bytes": 1939,
+      "sha256": "efffeab34133c3981a2bb15048713741a92c5732fcdd0c5ec02e210c1b771d10"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/unseen-audit.json",
+      "mode": "100644",
+      "git_oid": "3307b02266dd366ef23d1c083924ecc352fd02e0",
+      "bytes": 855,
+      "sha256": "3db0e3b09a6923ebc40536eaf91c058563ec527bd6eb443bc9fe98965d2c5f24"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/verification.txt",
+      "mode": "100644",
+      "git_oid": "a83448ad263c9e28307aa6a72fa155afe8969617",
+      "bytes": 130,
+      "sha256": "217a93a07abcf1058687b0cda941896679d9faf4d78628ca4ff3e4a757eb54fa"
+    },
+    {
+      "path": "outputs/信函水平日期与底部印章_2026-11-18/verify.py",
+      "mode": "100644",
+      "git_oid": "0466d72f9d12561570e33ca2e9b9fe598320b206",
+      "bytes": 2867,
+      "sha256": "5a3d42d5d9732d892c26729cd3a0392d0c87ae83aba8d61d3bfe4f6c9e3b0fe3"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/README.md",
+      "mode": "100644",
+      "git_oid": "8fc472f2923aed733069904b7ff3b1a586d2023f",
+      "bytes": 4972,
+      "sha256": "d36d753854a2598a14db897d7afe3ce749945396fb2388e60ef2c271f64c260f"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/check_dates.py",
+      "mode": "100644",
+      "git_oid": "3e053f9cec42085b7358fc214357f2313e44fcbd",
+      "bytes": 1856,
+      "sha256": "7aba1616693e59c5ee0b6991e9114fd2a0af155e5574b94f16dc40f9b54c164c"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/check_geometry.py",
+      "mode": "100644",
+      "git_oid": "81a4bd26d276edea51e190160e2c45e6cf7a8c42",
+      "bytes": 720,
+      "sha256": "df25f2cba5bc41f3309cec08b5a6882bee6633b0b68ac1f83f91620cbe2a869d"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/date-tests.log",
+      "mode": "100644",
+      "git_oid": "946c0ae51de6e40c98c957187e60e58d9541d526",
+      "bytes": 362,
+      "sha256": "399b88b218ceeda988dbcc50591006961e0bde5f9699350450168a22f9eb1768"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/date_match.py",
+      "mode": "100644",
+      "git_oid": "f46782bf0468189b7c6949df50e12d58970e73c7",
+      "bytes": 1238,
+      "sha256": "22867e32e76ff67047b8e4c5d7571aa79f1e05b8f1db3119c26eba0f4a0b5769"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/edge_scan.py",
+      "mode": "100644",
+      "git_oid": "72491045d9b10e4fe1ac1c67765e3bd2ce905aff",
+      "bytes": 5847,
+      "sha256": "1f2a87d32c370108104e3cb9781d5bd5646fdff22adb5cb499971ba32c5dde25"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/frozen.sha256",
+      "mode": "100644",
+      "git_oid": "16909ce67f4e1667b6919ac54b774b3b30abadab",
+      "bytes": 397,
+      "sha256": "f6eb228c2799211951a1f9f1efbfd5f51942406064d18ea2414fd2409d897735"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/geometry.txt",
+      "mode": "100644",
+      "git_oid": "a421eeb09ba5172660e74461b6dee9650f9935a7",
+      "bytes": 105,
+      "sha256": "b6d3362d2eb6dbe7fe23d562bec42ef7348c4506b74354d86fa216551ca64f6b"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/protocol.json",
+      "mode": "100644",
+      "git_oid": "50b7162aef8fa73c4be9bbe5e8490b4aa209002f",
+      "bytes": 712,
+      "sha256": "5291a8ee46a1ad2d7a0c7b0616366d6ed8c56d15567b5c0fb6a166006009850d"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/reference-assisted.json",
+      "mode": "100644",
+      "git_oid": "282fa79d65a15a621868d77b0af159102f65721b",
+      "bytes": 32409,
+      "sha256": "f3243720609241f2bd56a9d1053c95ef01ff4108e52abaf5a9492e7323f2ba72"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/results.json",
+      "mode": "100644",
+      "git_oid": "d279a14c7989b3c23fe93d8b7be56eb2ee11d2a2",
+      "bytes": 1374773,
+      "sha256": "a6199582ae815c5ff4ba5b2edec42784ace82240bcfd9456f255ec128663ea2c"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/run.log",
+      "mode": "100644",
+      "git_oid": "cc39c6803ffb8d458bdb95859c57a483d2e0bfd2",
+      "bytes": 5419,
+      "sha256": "569608891a9e1a106f8b13945db28c53c91306a08f44bed29883cbadb718476c"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/run_scan.py",
+      "mode": "100644",
+      "git_oid": "b9ac06fa8d6caf6adb68f286b11884b5cbdebd19",
+      "bytes": 5576,
+      "sha256": "4c325fd8d42b6d3c9c7f53c85412919cb71750a528a91c82edba344e1bc5a47b"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/smoke.json",
+      "mode": "100644",
+      "git_oid": "d3fa4ec28b9f64963f5b6feb3d27a94adee1190a",
+      "bytes": 57464,
+      "sha256": "9f96ce0972500def712f1f7aec55f1bf9ffa35e900573f6b164262fe9c9517a4"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/smoke.log",
+      "mode": "100644",
+      "git_oid": "6b01ef5950b7ddf5ed9a54352a8330cee9c04a93",
+      "bytes": 1334,
+      "sha256": "756fc2ab837acac896071fbc5aeb4cd18da3d82b5b881673f02d3f58d02a22a1"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/stamp_scan.py",
+      "mode": "100644",
+      "git_oid": "7df89dbcebd2140a7e95c8fa7657a5cbc44f96aa",
+      "bytes": 5584,
+      "sha256": "a74a3178faa922a0ee5c778b6137e2acd4079111c53d61349f1d3160b0adcba9"
+    },
+    {
+      "path": "outputs/印章定位放大评测_2026-11-17/versions.json",
+      "mode": "100644",
+      "git_oid": "89046802e144ac31d130f838a5c930c7760cb1d5",
+      "bytes": 1313,
+      "sha256": "7b1c4a4f6b334d4b3bb2d103b330028f926328942562c9763ff2ce43a9c493ad"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/README.md",
+      "mode": "100644",
+      "git_oid": "bf8cd59f2556f3b2bb9b880029c103e03be041a8",
+      "bytes": 3139,
+      "sha256": "4548c6ff67bcb9648315ebfa297d57a87698e971b96dbcd5e5899380e775afbd"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/compare.py",
+      "mode": "100644",
+      "git_oid": "2001c092590bb860e7d20043d5e6b95cdd3d793d",
+      "bytes": 1551,
+      "sha256": "4d6f3cc026afabfa81ff249ee49ec0feb24809e51d0dc4e1443c48bb2a91b709"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/comparison.txt",
+      "mode": "100644",
+      "git_oid": "af4ba4efc950b0b4ef993bf2530ad47a86480117",
+      "bytes": 604,
+      "sha256": "07f881f6db7b86733f8666885d83d8d918e1f223906b57bd8d76cc857410a870"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/date_repair.py",
+      "mode": "100644",
+      "git_oid": "0d9afa041f500cd8ad9d7c8d311bc172781572ef",
+      "bytes": 4332,
+      "sha256": "12c3f489e2a3c28e2f22570760d1e47aea4ced82b7f486c9c8b6a75caf3cea0a"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/frozen.sha256",
+      "mode": "100644",
+      "git_oid": "ad8f8d1f838fd593fcc7a7b780b4aee83460d243",
+      "bytes": 718,
+      "sha256": "7fdfc53b620164501d3f11441d46d98202161fbae3fa6d016ca15235f26b4e2f"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/hyphen-only.json",
+      "mode": "100644",
+      "git_oid": "b9fc4f857cb927d695acf13316970bd9ccf584c3",
+      "bytes": 416908,
+      "sha256": "eabb05c9b0d2cac20b07dd833d03a3ef1825310d1d2a4d5a6eaf10ac906e6628"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/marshall.json",
+      "mode": "100644",
+      "git_oid": "80cb73a407f83efb54684832b6f35c124424ac62",
+      "bytes": 416900,
+      "sha256": "c9b1491c501126069c379b9e9df5d2fc8a6702882ca05361bb9b43ff01d04bd2"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/original-comparison.txt",
+      "mode": "100644",
+      "git_oid": "8d9d65e2c46f6476f714660d1b70bdc0dd4b8e63",
+      "bytes": 230,
+      "sha256": "44ccdfab43eeab43935ae1ce626c7cd897dbcbfc9b71d3fa42a13784e3bc9d46"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/original.json",
+      "mode": "100644",
+      "git_oid": "c32ff813e8e1987b05d349387aeb405543970210",
+      "bytes": 632922,
+      "sha256": "d0070eaa1d99ca632cb454457d3b0dad123d88f6273b4a48d08e00f08f88e8ef"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/probe_right.py",
+      "mode": "100644",
+      "git_oid": "c63a35b9eaea65b626c5bd974dbfbe19bb3465b4",
+      "bytes": 2214,
+      "sha256": "a5741194852de36fc4ad64eabd92c51a00723adc05a0be760bb79d27c38c3532"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/right-probe.json",
+      "mode": "100644",
+      "git_oid": "b4f5adbeafaa0a293e168c2c08bb076ba128a8c7",
+      "bytes": 6733,
+      "sha256": "9b28cb74bfe0979831a43dc33fcfda01271d680c644168dd0730c76d23d60a49"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/run.py",
+      "mode": "100644",
+      "git_oid": "3c3caed851170ad885686cc47cc2a028a1289bf3",
+      "bytes": 1175,
+      "sha256": "dcc312a1cdd0cb7e7e9bbc3e0e166f0336ba49f23f0a918e8f5ff20b0c838aa9"
+    },
+    {
+      "path": "outputs/印章日期修复_2026-11-18/test_dates.py",
+      "mode": "100644",
+      "git_oid": "4f9f0f3622645c11c76efdc236a4e36683a6e6c4",
+      "bytes": 2785,
+      "sha256": "17d873b3f2e31f9065b454fc4b2606a97567e38bc63002e6eca968925a2f7b99"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/README.md",
+      "mode": "100644",
+      "git_oid": "58b731d3bd15d72ae1e9e46ec7b4f243c425754f",
+      "bytes": 5046,
+      "sha256": "9e034b577d10f0dd58b25c56f7dfdc0c1bb05748d124868e3c206cf7d7f4d128"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/bands-only-comparison.txt",
+      "mode": "100644",
+      "git_oid": "7312271683cd4a794f08af62dfbfa7c5890accbd",
+      "bytes": 1125,
+      "sha256": "42ce275af342f10400d81120255669e8941b68c7515c501e4e520e7bbfaf83c3"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/bands-only-marshall.json",
+      "mode": "100644",
+      "git_oid": "fee73d398cad4d97ef272d41720e37386ad23269",
+      "bytes": 1486752,
+      "sha256": "25c82ae8bd3e8eec01092011ae9e41aacc9961cef2d999fe9483465ac398397c"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/bands-only-original.json",
+      "mode": "100644",
+      "git_oid": "aa717f96d7d4403a0116950c225a2841c6cbcf63",
+      "bytes": 754550,
+      "sha256": "c5652f0df5b0dc159c6b167d5a7deac4e1ff6519b7277c47aa550a77700797ad"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/baseline-marshall.json",
+      "mode": "100644",
+      "git_oid": "ce1fc0ddb292adeab6b3a36d0a8ccaaaa66ab291",
+      "bytes": 416902,
+      "sha256": "42efd213691ae31a0f99ef71cf99fdc9e836b2e2e55eeaae379be5c6c41e0637"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/baseline-original.json",
+      "mode": "100644",
+      "git_oid": "5700a79535f7ed4f2e308ee2a884c7b45496600a",
+      "bytes": 632982,
+      "sha256": "9c838d6b563fb02e3eaf610205ae970223f61600a8ae1082003e53e27eb01fa7"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/compare.py",
+      "mode": "100644",
+      "git_oid": "d620ee0dbc9d5ec798f31b7be248bd742733b366",
+      "bytes": 2830,
+      "sha256": "261b76d31d4f470ace91a09e1fa7c0e7c2354eb2ead3ea6a17aa9dc33c5e344e"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/cross-probe-marshall-comparison.txt",
+      "mode": "100644",
+      "git_oid": "ad6f9f7e792da609cdf4d9a65d2c312f641d489a",
+      "bytes": 1441,
+      "sha256": "f073a77fb67bd24acd156fef28f3f7c51dcffe2088c58e5b211582fd8b89cd3a"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/cross-probe-marshall.json",
+      "mode": "100644",
+      "git_oid": "9929643021969f73473ef0010c60024625f4b2e5",
+      "bytes": 1471848,
+      "sha256": "78365b3f639d00eefd7e3d482ee1026700beebdcf208469b06403ff1c922a5e3"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/cross-probe-original-comparison.txt",
+      "mode": "100644",
+      "git_oid": "9a36528a60b173dce5eb7fa3527aa23c35939979",
+      "bytes": 421,
+      "sha256": "51c7ff47a7e1b67269a20fe2359a50e590097c2e60bd0bf1595132bd18066370"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/cross-probe-original.json",
+      "mode": "100644",
+      "git_oid": "0cbb4fedf8b76df0f374a32a470530b981ad2b48",
+      "bytes": 694400,
+      "sha256": "4be81e711cb0d827f1b65400fc19ef2eb3bd852746425a6e791d098d1f2e0b93"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/frozen.sha256",
+      "mode": "100644",
+      "git_oid": "6356a14af0a48cf812fcdf5c367929982dd7c473",
+      "bytes": 1502,
+      "sha256": "71ddbc615f10f0bd143fc7c023001227b68c3334a6137baa8a6a035bccfcbe30"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/marshall-comparison.txt",
+      "mode": "100644",
+      "git_oid": "ad6f9f7e792da609cdf4d9a65d2c312f641d489a",
+      "bytes": 1441,
+      "sha256": "f073a77fb67bd24acd156fef28f3f7c51dcffe2088c58e5b211582fd8b89cd3a"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/original-comparison.txt",
+      "mode": "100644",
+      "git_oid": "f036ddab187ea8cfc54cab7ece055f61e8ced413",
+      "bytes": 364,
+      "sha256": "2f6ab03be4de5bacd4bb2ba2ba9fcd234784a7d41896d7bb96786c808aed3d23"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/reserved-marshall.json",
+      "mode": "100644",
+      "git_oid": "b03df6a6a28b6371226f20d057f6fe8a3a729d12",
+      "bytes": 1471851,
+      "sha256": "39b5c929e358b50edc665f4f260f152870a2b17dacdd4585f6a6886dc16ae5d9"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/reserved-original.json",
+      "mode": "100644",
+      "git_oid": "c2ec66b02a3a840f6135cd5d0841923798d4ced2",
+      "bytes": 745371,
+      "sha256": "02707ea31b9aaa53fd9eb5924bda245bc3166ec8bd4659aa9cd80d6acc3de0fc"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/reserved.py",
+      "mode": "100644",
+      "git_oid": "3968c4cc465c4ba77c85973d749339f013c6ccc3",
+      "bytes": 8844,
+      "sha256": "858603d0a43259128521cb0ec351bfb9c35471359a228e25ed9281bcaf7b01bf"
+    },
+    {
+      "path": "outputs/印章正文预算复验_2026-11-18/run.py",
+      "mode": "100644",
+      "git_oid": "d34378f224b685628e0af327e3d0ecfaf80ab2d6",
+      "bytes": 1661,
+      "sha256": "08a1900f9925fc6d79e1123b6b8d9d3c1843d5bacd48d88c7d4bb9b330b62118"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/README.md",
+      "mode": "100644",
+      "git_oid": "15aae9149c44a2257cc7350222089c700a5a9e5c",
+      "bytes": 3455,
+      "sha256": "908a72eb457220d3ff1b297631ea28c3b0e1796e7156b115c85371fe56b52b26"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/data/robinson.jpg",
+      "mode": "100644",
+      "git_oid": "af880b344fcaca811dda22be1698ebcf5c92337c",
+      "bytes": 77282,
+      "sha256": "404e658144f4fbac447d17a50c98e8c670e517329138d6b986df4a823d4e6008"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/data/wells.jpg",
+      "mode": "100644",
+      "git_oid": "565b9b4780139cfa6a0f23e20f15642af769f97b",
+      "bytes": 108440,
+      "sha256": "9261dd7083537f95a360952a9cb80591e2e1551691ec5d8a01e675f92040bc3a"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/frozen.sha256",
+      "mode": "100644",
+      "git_oid": "c6cbef2861ead0ee551e025c3f571886b9aa659d",
+      "bytes": 1745,
+      "sha256": "eefc4fc7da64d7ef8de4e0e54ccb3ca23890d10de3bb002316acb7ce51053e7e"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/protocol.json",
+      "mode": "100644",
+      "git_oid": "6786c8edb0544b644ae66d29b71cace5d7b7ade0",
+      "bytes": 2851,
+      "sha256": "55edb21ee2c2f46ee0cfdc8ff6bef56fcd5f2b7b416ff749775101e7e29207f3"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/results.json",
+      "mode": "100644",
+      "git_oid": "5d5c4ea9494ed3cd69075aa2a7d7821b179d6a9f",
+      "bytes": 337039,
+      "sha256": "b21624b39aaca5e5228b787c6bcf6f00c37d3a6a7707abe26a68ce6abda658df"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/rows.jq",
+      "mode": "100644",
+      "git_oid": "7dbf4394a367fe117fd4a5c6ad855ea295b4a477",
+      "bytes": 461,
+      "sha256": "9e8dc29cd0ba336bd3ed8e362ce4fed39b33178930ce87cecf2e7876dbadca0e"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/rows.tsv",
+      "mode": "100644",
+      "git_oid": "2ce91c7a4a073df7c2d17a2720f36cfef450fcf2",
+      "bytes": 2404,
+      "sha256": "a760ce3538e9918fab3b96c4e7c7d5be9ada53a5e0f9a9f847e2eb1ad546b954"
+    },
+    {
+      "path": "outputs/未见历史信函评测_2026-11-18/run.py",
+      "mode": "100644",
+      "git_oid": "db6ae436e05f79d7756e0053c467a3686ff05410",
+      "bytes": 5088,
+      "sha256": "3e647caae98fe72cebc7fe5a12a11615eae5269a5dbda0d0964ce4b13cc732ab"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/README.md",
+      "mode": "100644",
+      "git_oid": "dd13ad100eb9e112235a1ed24e6836b705443bbc",
+      "bytes": 3347,
+      "sha256": "2c8709f1c158515605e5e8fda0c55df4c96078982584691da42fa588f8fcc5bf"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/comparison.txt",
+      "mode": "100644",
+      "git_oid": "7a30b48bdf8f5ab46411bd3ef9c814fdfbc7edb6",
+      "bytes": 2614,
+      "sha256": "20f0fb4a03082d67615c7a6e2fb982410c28214f4cd306a2a3811c8ea4ae84e4"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/frozen.sha256",
+      "mode": "100644",
+      "git_oid": "7c2228d8ec8d3852baa29f79fe58fdd01f4c780b",
+      "bytes": 551,
+      "sha256": "cdc75a7e7bcb2e0bf0b157d2be7966efabb59b4825e457e37f4f411ea47ec88e"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/heading.py",
+      "mode": "100644",
+      "git_oid": "138626c2dafe69dcb03068559298fe5acff2085f",
+      "bytes": 10647,
+      "sha256": "d5d11040fc5a8598002f7fafe697b2460aa2bc3e7722a3d85d1183e64f9ee014"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/marshall.json",
+      "mode": "100644",
+      "git_oid": "1c67651c133740e43c54668305a422d0ac336117",
+      "bytes": 1475441,
+      "sha256": "25b218871328547c306b875d0048afdcbd88274cf566ea2be926dcdcc6333e42"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/original-checked.json",
+      "mode": "100644",
+      "git_oid": "a38f55a6881bd899ad4b38b53d3bb162f617f840",
+      "bytes": 695002,
+      "sha256": "ab13218f56e64456e19875e70901ee24abc5da03be1c2bb4fb8a057876ce2600"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/run.py",
+      "mode": "100644",
+      "git_oid": "0110582bbe0b5bf1c5092267c12f8d3ed0c3a964",
+      "bytes": 1610,
+      "sha256": "1c21a8b1e4b3c98d2353f0dfc3ffc4e65d3c9a431d8454e3492def022d2b5cfc"
+    },
+    {
+      "path": "outputs/正文标题优先复读_2026-11-18/verify.py",
+      "mode": "100644",
+      "git_oid": "9650198d37b38109bdceba302223469e18b52ff7",
+      "bytes": 1890,
+      "sha256": "37b959a0f2577e5e98ff98578744f1950cf4020ba7a4d77c16b270855a8740f5"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/README.md",
+      "mode": "100644",
+      "git_oid": "fdbcfcda445fddbd4f233d3dcd56b122e3d160dd",
+      "bytes": 9414,
+      "sha256": "3becc8de006618334297f915bbf749ec1990a447350e39a93700c0f59857c03d"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/annotation_sheet.py",
+      "mode": "100644",
+      "git_oid": "84fb9d150fe23a261bd13af95ff4073ae462402c",
+      "bytes": 3272,
+      "sha256": "14bee75d17c7cf4b9d2fbf31b69e297a822014654e208bb689d787afc18c7f79"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/audit.py",
+      "mode": "100644",
+      "git_oid": "49a2a659d6d33284ca517efff0370035eb794b21",
+      "bytes": 7078,
+      "sha256": "2aedcc165f30a1fe1a5031a2ecd54eb8c2ca31e90bec04b52822ce37c76ce604"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/benchmark.py",
+      "mode": "100644",
+      "git_oid": "11b1dc4924e4ca487cc571318f1f897b56d53028",
+      "bytes": 3860,
+      "sha256": "2d5cdfe825fa94528c056c9f36415240a7c0ee29dbdd799a348264b676b7d150"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/blind-labels.png",
+      "mode": "100644",
+      "git_oid": "8398958552703b8a56a917b03f75cb5a84bd01ca",
+      "bytes": 210456,
+      "sha256": "db039e9686b0ef96e22eb3656ab6014b292cc07682048ad025dca44933c019cc"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/control/diggs-masked.png",
+      "mode": "100644",
+      "git_oid": "37247a6a1229eb5d5b3bd9295c1d8f6164017c44",
+      "bytes": 277249,
+      "sha256": "62b9d4f458bebc9134d981008e970622894db3856286cac4662b8cbd16041165"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/data/cowell.png",
+      "mode": "100644",
+      "git_oid": "40eee78e13a216f950661eb2fea736a5dcd9c463",
+      "bytes": 881938,
+      "sha256": "f29690e362f7f59f28f0fee3900eaf655a1f530c1ba33f3564d69ae78ed619c6"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/data/griffith-original.pdf",
+      "mode": "100644",
+      "git_oid": "cb1e06c7baca624e833443e6cbf6bfeb46f60c5f",
+      "bytes": 3500130,
+      "sha256": "c2bb903ae350f592f0777aeed9596b19bae3be07378ca54c27beb091b2f07617"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/data/griffith.png",
+      "mode": "100644",
+      "git_oid": "771c0fd9b7926b4941204cb6a0f3bef4012c3716",
+      "bytes": 54838,
+      "sha256": "3e3b02b832c6cc79ba7193e94cf9d2d7e8d7daa8a145e68eab550127e9be7bcc"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/delivery.sha256",
+      "mode": "100644",
+      "git_oid": "91d007f77775e5b981bfd1b61cec975260222123",
+      "bytes": 3379,
+      "sha256": "482b53667fbbd3682df20c4ac9cf2fd7597b74ae91d757cf51d7faf630e4bdea"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/design.md",
+      "mode": "100644",
+      "git_oid": "6f544b0b91e1fe16577c7ea4dde5f8af44f02582",
+      "bytes": 2639,
+      "sha256": "acff3431f79a0a735738eb0756b285bdd032f4cb906ebf77ec500744a528c8c8"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/dev-focus.json",
+      "mode": "100644",
+      "git_oid": "c6995bae9270373e07a4bb5f948454340990528d",
+      "bytes": 89473,
+      "sha256": "8a723a39b366cca651348aaeecd4ebe49c716078e2fce0257fe9cc8c4cc74859"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/dev-linked.json",
+      "mode": "100644",
+      "git_oid": "c2c8a9836652ab17c68f76d0a11fb066f190ee8c",
+      "bytes": 95728,
+      "sha256": "21ab55d7870993f4bac35b37dfd1fad81bb99e887654e1557e6806719257f813"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-prefix-probe.json",
+      "mode": "100644",
+      "git_oid": "389c1ab787f8e0ff3764aeca55ce9ec8f734b918",
+      "bytes": 4116,
+      "sha256": "1649c5ea2ff39336c8e24ffc91b526f9c12e190e53ee7cdfb2c0d16920f6328b"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-probe.json",
+      "mode": "100644",
+      "git_oid": "50f7393f9c99eda3fc2c67069506640516fe4291",
+      "bytes": 91246,
+      "sha256": "041d25bfffcfb658ec76dd0f0068807ab629f3a5d4b205752034b4a5c7cb380c"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-replay.json",
+      "mode": "100644",
+      "git_oid": "7d3f1c3991cc9e46f0fe44d51d5acd3c20793876",
+      "bytes": 136,
+      "sha256": "fc45da33a09eb9135cb5ee843e8ecd424576a4594e6f4edb5fff805bd0c398a8"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-results.json",
+      "mode": "100644",
+      "git_oid": "e26ce25fcf879b98597583df6d97ea839ebe3e4d",
+      "bytes": 793995,
+      "sha256": "f9144cc22b7ae8b3f76d69554430c5fa95df36c089a3cb4f5ab4038ab97a22aa"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-rows.tsv",
+      "mode": "100644",
+      "git_oid": "cbfbc45bc40d9a058954a277d34966c92192110a",
+      "bytes": 2184,
+      "sha256": "1f2002fb44235030f3ce1e49a728bf0e1078070bb5f51ecb8ac385ff2f3a770d"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development-summary.tsv",
+      "mode": "100644",
+      "git_oid": "e776cc482f06ab033439b63ce84b8edb8f364ce4",
+      "bytes": 902,
+      "sha256": "b1031f22192b66e2ed3670fa6ab29d2d0fe15b0e7daaeb260aef1266bfbe8e16"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development.json",
+      "mode": "100644",
+      "git_oid": "4414b6342898ae9ba63631176454e209ac1b443e",
+      "bytes": 1938,
+      "sha256": "7f7e6e056eb0d250e0502d26ffb3405d7c7919736777ae52ff3d0c1734785ce1"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/development.sha256",
+      "mode": "100644",
+      "git_oid": "b8b827f8ae6a134b6ab41cecc200275bddd5ae50",
+      "bytes": 842,
+      "sha256": "c1bdd36007bb829b9c694f749733f7d6f35d1eb00ae867a1d30ff9606f5df53e"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/evidence.py",
+      "mode": "100644",
+      "git_oid": "30835b8fd6c5130e9f61b240ce41cda457558452",
+      "bytes": 6219,
+      "sha256": "866c539ce7f2b7abafb40f630bc2d71b6937649aad5f8abff36d8c05b4a03cc2"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/frozen-reproduction.json",
+      "mode": "100644",
+      "git_oid": "fda75d83c725f6fe41f0bcfc49754996e55d7be7",
+      "bytes": 915,
+      "sha256": "6c7bb610842db386fd47c9c6a4b485a7de70f9b7189dcfc5d616bae679bdb1aa"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/frozen-verification.json",
+      "mode": "100644",
+      "git_oid": "7ea9e4d7fbfa00e35e672bbcfef9fe7fa6575ed6",
+      "bytes": 847,
+      "sha256": "e09b3a09af217b0e0d93ae7ea24d8f757c2e911fb70e8d5a16ff45b737f5b895"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/heldout-fresh-repeat.json",
+      "mode": "100644",
+      "git_oid": "442e0e5350665e9b6f9807d59d903b7837fa3b6a",
+      "bytes": 413958,
+      "sha256": "1f79379122181db86826eda8190627baf01b9a586e41cacc5dc7535a9165d8d1"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/heldout-fresh-verification.json",
+      "mode": "100644",
+      "git_oid": "a1c12198e937038ef580d930adc0f9b8f6148ffa",
+      "bytes": 194,
+      "sha256": "804afdd01c32b670a534f457f6ea89c1b09e728b53404b3c91d250470499da07"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/heldout-results.json",
+      "mode": "100644",
+      "git_oid": "11ebca089aa6d66cbe1773425230e10a4e0b0c33",
+      "bytes": 413959,
+      "sha256": "2182c7fd52d3a0b09125629ae54f56dc498122da0f06de829f9ef4368b0324ae"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/heldout-rows.tsv",
+      "mode": "100644",
+      "git_oid": "18d6436e7ccc4dd820d2f9d79e17ac91833093b8",
+      "bytes": 968,
+      "sha256": "4f3c8a108a798fdd6912adb12fc5a613567b927b7475be1f37dd6a38d3f392a6"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/heldout-summary.tsv",
+      "mode": "100644",
+      "git_oid": "09755508fc278fef37f6e274f6d5b0c173f99339",
+      "bytes": 717,
+      "sha256": "2a5d2f994fcfb7ad9a2991345e2f7afcfe84c53e0fa0cc73ce19301ec3305814"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/holdout-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "ae48799bb9ef375948aa1b54e60df65140b4d319",
+      "bytes": 21,
+      "sha256": "bfad4d6f745357132c4e4f7d7518b01357b44108cb50e706650bfa6c6b83c9a4"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/holdout-replay.json",
+      "mode": "100644",
+      "git_oid": "47d47738193ca0ac50963c0e048f31234ff42859",
+      "bytes": 136,
+      "sha256": "488a33697d9c5436c22f46ae90e95675bd58ee9e17a42199645dbb3e3426044a"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/holdout.json",
+      "mode": "100644",
+      "git_oid": "98a2e862bd9509d20a861ea9e6747f12d8e343f2",
+      "bytes": 3556,
+      "sha256": "8f80dd313dc41e4b8819ce66c6a3c1d8537ac0703ebdc41cdb03829676fb3e89"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/holdout.sha256",
+      "mode": "100644",
+      "git_oid": "835857a5151f461565f377d67c06584450b0d06f",
+      "bytes": 766,
+      "sha256": "97ba511c670244629a8b7290c358f5713b4f6c220e0d95f9022a8b13ca73de8b"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/imprint.py",
+      "mode": "100644",
+      "git_oid": "a0672f1cbe89999f4cd11acd7b8f8c4fa5ba2904",
+      "bytes": 4527,
+      "sha256": "d31601fd3761f38db5f4ef2f154d6ffdb499af865ccc3480d723a1cf41a94a1c"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/mask_control.py",
+      "mode": "100644",
+      "git_oid": "a06cf8c64ac264ed400046f75f062e35816d82ec",
+      "bytes": 1327,
+      "sha256": "3419874dcaa713ff342c8820ed9259c65ba95f3fbc6b417be75eb054602e2ea8"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative-replay.json",
+      "mode": "100644",
+      "git_oid": "5ccfa018431a357102eb6b531ce30d92be4e28e1",
+      "bytes": 135,
+      "sha256": "07b5014e0371552a16d6d3db88218154c33c4219197ea76d1ffe7226370c651f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative-results.json",
+      "mode": "100644",
+      "git_oid": "26affff54d82029a15ea36f6ee2c5e160c110703",
+      "bytes": 140033,
+      "sha256": "c8a373fab692e4d161a2c8a66e64a5d733e2d3549a7aa0b72ecf299fd1a5e665"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative-rows.tsv",
+      "mode": "100644",
+      "git_oid": "fc8883c819916fa95b6555ac0eb7b680b6baa6c8",
+      "bytes": 406,
+      "sha256": "aa43aedeb877edfee39ae98ad38971b9bbe9caae42f557163823ace6fd3ba1ac"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative-summary.tsv",
+      "mode": "100644",
+      "git_oid": "27c745f6419569813a885ea48a65866b8fa6e965",
+      "bytes": 586,
+      "sha256": "7c76cd92842b81392a2a1dc1e6ba25bb23482a8a424c2537bf0941990b22e01f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative.json",
+      "mode": "100644",
+      "git_oid": "b727cab435b7e92aa740ef7973d75c5429c6cc18",
+      "bytes": 1312,
+      "sha256": "2071f8169d86400fc04163c3d10c04bfd1337c4b9b36c495267a4a9b3deb65b2"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/negative.sha256",
+      "mode": "100644",
+      "git_oid": "1bfcc95b4fcc002441ab5094253628086a8d7bc0",
+      "bytes": 171,
+      "sha256": "170df305d236ead049b69620acdd37404aa9474c0f643ae53ad18150a3aaba88"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/policy-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "57dd25e0e3b870725ed3d17f04afe19c7ff8bcc9",
+      "bytes": 21,
+      "sha256": "ba0b3f2e014e92bbaf4d513d120be206d4afb0f81ead4a2ee5de6f377c0c72be"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/policy.sha256",
+      "mode": "100644",
+      "git_oid": "f284df54ba3b81077ff4dedc1548f4d71ed2120e",
+      "bytes": 1400,
+      "sha256": "9e3ed5b627d5d2ce2cde22cb1cc9f4b2a4c9394ecbe7c7750b294eedfa67d74f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/prepare_inputs.py",
+      "mode": "100644",
+      "git_oid": "b50c362ffefebd6dbe5e6fcab34cea151349a06c",
+      "bytes": 1808,
+      "sha256": "d7149f33d0189a0d93e12cf9be07adc7621c2e00860ee64b5d91c50675fc7f8a"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/receipt.py",
+      "mode": "100644",
+      "git_oid": "aa50d51c579fa8a757ed2e3b2110e3ff5285e053",
+      "bytes": 19534,
+      "sha256": "a840311cc033dc7b3f8e632ed75a4b87428fa306af05b7850af8af0e6719a145"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/recompute.py",
+      "mode": "100644",
+      "git_oid": "5c8dd25d16fae843758b1e18ecb07e111ab9ae86",
+      "bytes": 3412,
+      "sha256": "7061bbc31b01b0fe0e3903b4dea200d671b47555ad76319ec0e8f5bad4b2110f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/replay.py",
+      "mode": "100644",
+      "git_oid": "f6201c754e82fabeeba1ea4fd8b373b4adad6cbb",
+      "bytes": 2219,
+      "sha256": "015989ab6d0dd1d015c138fc84d0a92361d1ef2cb5be113842f7396c839e2d14"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/README.md",
+      "mode": "100644",
+      "git_oid": "ea9976d7542cf24eb541a968545d05e7cabc7617",
+      "bytes": 8973,
+      "sha256": "8bc38f8982f825565d24342088e076595a3a9ccd0bd1265edf03deb114610154"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/blind-labels.png",
+      "mode": "100644",
+      "git_oid": "5f1b4196c5a85f5f26fec8335a797d247d93a833",
+      "bytes": 150037,
+      "sha256": "7baaf0aa67eb51d63e599573c0350a6a8e5a69a3fc941c1c7f14c2c964bcf667"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/data/tweed.png",
+      "mode": "100644",
+      "git_oid": "0b3d458531e1d0fe43ab580d12cb95a383242483",
+      "bytes": 427558,
+      "sha256": "380ae3f70666036915841c9273c160fb115a787c7c6230d402227687da863a12"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/design.md",
+      "mode": "100644",
+      "git_oid": "11b9243848ada2fefa7c83c770ac0bce2029954b",
+      "bytes": 1452,
+      "sha256": "8aeb51e5aeaaffa7e0954a0eaf906769fe02346f6114ee8edaab1b08182ce5ee"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/diagnose_griffith.py",
+      "mode": "100644",
+      "git_oid": "001eb30506d562ee00f550b420767fb85d0f6761",
+      "bytes": 3130,
+      "sha256": "3a610fc7a0d726c0c7180765f059407e18920567344f2efb81fa033fca3b09d7"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/experiment.py",
+      "mode": "100644",
+      "git_oid": "2ad8cdbbc6c576afe13467e4b705cd9e20a1f3c9",
+      "bytes": 7229,
+      "sha256": "85bf4ed04e01bf49fdeb8936e12ac37f2de8cbcf50daf1c860ddcc6ed8f7eedc"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/griffith-cli.json",
+      "mode": "100644",
+      "git_oid": "a512b50426d80aa792a765c0ef9fb250805e17b0",
+      "bytes": 46818,
+      "sha256": "996305c7d17773341f8d695ec3faf8c2b623cd5c3dd6c04192795cce3e678026"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/griffith-diagnostic.json",
+      "mode": "100644",
+      "git_oid": "7cc94c43ad93672cfb57d033f21cc0a19eccd2b0",
+      "bytes": 2703,
+      "sha256": "54a93ec5b24856839466415acdaaee067dedcf0a1baaf429e8e24856381c094f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/heldout-results.json",
+      "mode": "100644",
+      "git_oid": "5827a03c2492840fbdb46d43533f07c9cdf99c16",
+      "bytes": 327400,
+      "sha256": "a95c26db7c356b29d40863ca8c9c88cdb875d3a71d91849ab6360796e7242096"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/heldout-rows.tsv",
+      "mode": "100644",
+      "git_oid": "e03650dfb467e91bc1ed71e3799e41a004ebc2d7",
+      "bytes": 427,
+      "sha256": "898a6e88cab774b13dacc4bdf285f3ddf639288f1d14a09582265e4d9412119a"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/heldout-verification.json",
+      "mode": "100644",
+      "git_oid": "85c15864e215350cffc38ab6585b7ecbbcb0b12d",
+      "bytes": 157,
+      "sha256": "52b69375f275abfbf5602621b6e61257ba53b8d98a7075c69920474406b09db8"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/holdout-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "57d3c7f9d4eb11e5da93eb6272e7e5f7eeaa62e3",
+      "bytes": 21,
+      "sha256": "6cc8a4beacbbbaa83a2559268d206b44c78381e5f3f18ae1ac1cdd4874b57439"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/holdout.json",
+      "mode": "100644",
+      "git_oid": "783657b7e9519fc4dff80e36e7ef804d08c6b8d5",
+      "bytes": 2094,
+      "sha256": "018e8420db269de8f077ec2b2f0666ce97c99df9121f1b7b481d2b14ad7da01d"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/holdout.sha256",
+      "mode": "100644",
+      "git_oid": "10cbd6752281125118391079f3f035751d2526d2",
+      "bytes": 581,
+      "sha256": "6f6a8d1d12dc9d47c4ce6404056827db11e4828e82be9d877883a35c4a3f9a83"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/policy-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "1503054742e18d4d0547727f7b5ca25bd381ac69",
+      "bytes": 21,
+      "sha256": "3963b426457de93ec71d61b64b0b16421de7ff5dfe9ddefcff77de0ef8a96fb9"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/policy.sha256",
+      "mode": "100644",
+      "git_oid": "d8cfb6c68e50c1e3b6e115e6c26053775565597e",
+      "bytes": 922,
+      "sha256": "ff519027f8a93ec64cd7b7d6046339a114005da3d8da621f03405f103943ef2f"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/prepare.py",
+      "mode": "100644",
+      "git_oid": "d2fcce88fcf5061099fbce1bc68b6a7355ca4623",
+      "bytes": 1135,
+      "sha256": "2efd44ec0134640bc0ab69206c5cd3fffa00515d47adeaa7a2b769febb6f6e65"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/refine.py",
+      "mode": "100644",
+      "git_oid": "d9f3d16ad2616e629584f58a55d15c05d76f1e49",
+      "bytes": 7954,
+      "sha256": "50f27597abfcda5c4e552ff84170a953bdae7c9e6d2d46416acd1888a79ce306"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/regression-results.json",
+      "mode": "100644",
+      "git_oid": "e92feccf4c46cdb6e88372024bc873a069612f53",
+      "bytes": 1527938,
+      "sha256": "273170a38962fe9f1f8f1e7df439722f0fb98243c1382b19e0bab7a8610bfda0"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/regression-rows.tsv",
+      "mode": "100644",
+      "git_oid": "f2802143d4900dc4d0b44e71f913075c3d7c5ead",
+      "bytes": 1855,
+      "sha256": "5e2ce5cd7a872d8bfd29a3b6480371132a2bd1a12cb53ad376545467234c1455"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/regression-verification.json",
+      "mode": "100644",
+      "git_oid": "4516de13a2d24bfd430be78bc784612c1b98b860",
+      "bytes": 159,
+      "sha256": "e00f06ecbad5fde67bca08eac314f5ac7186565a9dcbed1fd489c16125febbb2"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/reserve/unseen-audit.json",
+      "mode": "100644",
+      "git_oid": "65f8ffef71bb44d3417b98d4b290bb132f0c8a14",
+      "bytes": 292,
+      "sha256": "303cabcccb4a9bf28839b52888f9e58c90da2316b6fbccd05e76bc471869c109"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/robinson-year-label-view.png",
+      "mode": "100644",
+      "git_oid": "5ea36a7ef158070bbc89def78c5dce5f5dea45a3",
+      "bytes": 42808,
+      "sha256": "cc863d9a58ec70de9b3939dda079d5e5817cde43f55727363e1cb0a716638bfe"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/run.sh",
+      "mode": "100755",
+      "git_oid": "c9b00f4cb5904d3a7cdc21a0848d01dc534ac2e7",
+      "bytes": 656,
+      "sha256": "2ef5cba690119f65f76390c61697badad37db9a137ed3fe577840f1c47d5dde0"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/runtime.py",
+      "mode": "100644",
+      "git_oid": "05709f1090e1bc7a6aadb2098947ec79cb922fba",
+      "bytes": 517,
+      "sha256": "30670abaf47a0c1d43dbd1950fcd20891ef9664c8233f01cf4116092e14d45c8"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/search.py",
+      "mode": "100644",
+      "git_oid": "bbd3418380f7e305cea7b560773b873f0a186978",
+      "bytes": 2739,
+      "sha256": "f88f3451257ad8578a59216666b17c84d22b2d69ed7feb7a51a30fa0492a68b5"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/test_evidence.py",
+      "mode": "100644",
+      "git_oid": "8a6db02cf7a3b5cf9e59ad0c355ff85949bf1476",
+      "bytes": 1667,
+      "sha256": "83b52ec30a2b02b35cbb2700031f25ff7df9c7cbf95737991b6e5ef04e98ad70"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/unseen-audit.json",
+      "mode": "100644",
+      "git_oid": "ee0e41acbfed92fd635455b55435c0a334965407",
+      "bytes": 989,
+      "sha256": "df3cb85ce44252db697b081894043f7532ebd1a0e3432aef292abb8219d04a12"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/verify_frozen.py",
+      "mode": "100644",
+      "git_oid": "5b05db0a092351219f87fc698f0b31384b4508e4",
+      "bytes": 3794,
+      "sha256": "9532659da44cb78f29a888998534f6ff14fd09e737669722d096feadf3bd0020"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/wells-year-label-view.png",
+      "mode": "100644",
+      "git_oid": "d0c2683fd89329b165292d251eacc835787bb67c",
+      "bytes": 31216,
+      "sha256": "d02a146bdb23d2588488c91bebbb4a4bc8f8ab839f691928c10d1bc0daaf4bc6"
+    },
+    {
+      "path": "outputs/页底印章年份复读_2026-11-18_晚间/wrong-year-query.json",
+      "mode": "100644",
+      "git_oid": "b621096bb31a59e7ce822553e132fd55e7a065c2",
+      "bytes": 96751,
+      "sha256": "d69883896518d19e373a7c90ddaffa9f79d3befc371262b0511729d2b0a82f73"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/README.md",
+      "mode": "100644",
+      "git_oid": "99df025b11b0cbff7df25ab627b85c0ffcf51e52",
+      "bytes": 5708,
+      "sha256": "2935162498c20e24f4a36d65b1d3fa3e10af444dc0df590e21f708505c7594d2"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/archive-sources.tsv",
+      "mode": "100644",
+      "git_oid": "285938a90182756733492459062648c2d978b661",
+      "bytes": 713,
+      "sha256": "96938297e3608433408eb13235929aeb14b710e34c90c394128d345506ebe3b9"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/aba1.pdf",
+      "mode": "100644",
+      "git_oid": "68ae897a33258d1f7e3d9aede53a3ef82477fc2d",
+      "bytes": 2865830,
+      "sha256": "bc1634b462f876022c255a7ebbf26aeabf807cfd1b337838f7461b68835db83e"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/ccr28.pdf",
+      "mode": "100644",
+      "git_oid": "2bf4e2a456cc4b44b624210a6677e2ed7fcc6aef",
+      "bytes": 4014263,
+      "sha256": "d5492c6752bb1754f21fb6a460d213c8fb616bea6981329389f558f5f2843635"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/d1.png",
+      "mode": "100644",
+      "git_oid": "58cb800979df07754457ca8c19037bbc15f291de",
+      "bytes": 228384,
+      "sha256": "31c1a94b636b214fb3344b71735b4b4dea6ce31e4869d8dd9a9a2e17ed66e8b7"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/d2.png",
+      "mode": "100644",
+      "git_oid": "eb5737ef6bfa1b19f1ad499f3a4b75bf6422b764",
+      "bytes": 214961,
+      "sha256": "2d01c60bd4548e7b7ac8734263c8bf0a5ae13548b49370e219258c5955a07924"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/d3.png",
+      "mode": "100644",
+      "git_oid": "1f5da3c654a04ce66eb0d63a03f5ed8594ce4a5e",
+      "bytes": 224115,
+      "sha256": "0539a5fbaabf46addd34b7a5dcd7231233c571535f09e79e97f88ca2abdf648e"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/d4.png",
+      "mode": "100644",
+      "git_oid": "4d19959f9abf38e3267eff6fe88eb4088b85c00c",
+      "bytes": 275290,
+      "sha256": "9d8d994abb7cc5624e3f79d1037241a38590cf8bdcd1d627a5eb91ea83263be0"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/griffith.png",
+      "mode": "100644",
+      "git_oid": "771c0fd9b7926b4941204cb6a0f3bef4012c3716",
+      "bytes": 54838,
+      "sha256": "3e3b02b832c6cc79ba7193e94cf9d2d7e8d7daa8a145e68eab550127e9be7bcc"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/n1.png",
+      "mode": "100644",
+      "git_oid": "1783f57a5defa1c3a135d2374d45cd089457a7a5",
+      "bytes": 90405,
+      "sha256": "140770f7694c74f5057c5f2de773ff5e7a2c020730a0c652b15d14e20be424d1"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/n2.png",
+      "mode": "100644",
+      "git_oid": "5eb8dac1fccc777e4f57d7cd18b0ed85b16cce07",
+      "bytes": 98520,
+      "sha256": "4809f81a792991034493851c93d70fdcde1d46ea30a53978fd85e0a2a7c52dc7"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/n3.png",
+      "mode": "100644",
+      "git_oid": "b460e9c3e3d0d33d42ffb82a094a3ff9bbb63eaa",
+      "bytes": 121531,
+      "sha256": "bf9b7e1c54c7ea3e47518912ce8867ed34c8957fcac3e3752d10daea3abf6535"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/n4.png",
+      "mode": "100644",
+      "git_oid": "4ed04e7f9e1d6cd14d1de64a0b9dec5e9659425c",
+      "bytes": 203026,
+      "sha256": "98e7d47d52d4a73e11a2d77fb34413a4e20e54164ad57c551248b55dc061a2fc"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/data/rfk7.pdf",
+      "mode": "100644",
+      "git_oid": "c615939b2ed2062e9300d7b4e6f1987b6fe9dc56",
+      "bytes": 2882750,
+      "sha256": "2119daa8a80b0232ad83c5d69f9e95cf5ac80e6ce4623f44bd2a290787ec405c"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/engine.sha256",
+      "mode": "100644",
+      "git_oid": "52fb9d355c5990e20c1ae093869d7b6fcdff5364",
+      "bytes": 441,
+      "sha256": "7244705b8e337a07fb72c9dc6c826a282a2a4748e8ae79879e0d0059c5b1ce3b"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/holdout-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "077216d3ff10da4547b6f34c3464a4d6017c5d93",
+      "bytes": 21,
+      "sha256": "e899eef107a46c6d6c146c1be1325b55c859871bee4ee1ba78faef93f4a17556"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/holdout.json",
+      "mode": "100644",
+      "git_oid": "f351a94fa6885b2c7c281261cf7722152499c387",
+      "bytes": 9255,
+      "sha256": "52d75092372b6e4d8fb78f4cd0ce5478017da7ab9a986f6be4244b947c8d780b"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/human-labels.json",
+      "mode": "100644",
+      "git_oid": "df1d59b14f0e8e277afc05c30d1afd6ddd376d70",
+      "bytes": 4058,
+      "sha256": "8b5b793755bbda1216713848d3f3e555760c5270841dd001826f3e266a6f5ec4"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/jobs.json",
+      "mode": "100644",
+      "git_oid": "f5f6088829018680f273f56d677b0996251f2832",
+      "bytes": 8503,
+      "sha256": "d4b10d353305359b89fc37d0d3da3c08963d7cd1c2023ef7f702f1a930f84955"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/labels.png",
+      "mode": "100644",
+      "git_oid": "307d120860341269b1aba9d7eebb4c64138cf716",
+      "bytes": 207336,
+      "sha256": "558d1869fa54b0c94abf6b35cbe1ce8c73172489cfced4c26f4e43c69a204544"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/original-locks/delivery.sha256",
+      "mode": "100644",
+      "git_oid": "571417411ec85428dbb0d5dfd8f76550bfbbd37f",
+      "bytes": 1525,
+      "sha256": "b960ae7a15241066a222891a89d51723853b64a4bb7f0f246e2eb9db56ecac9b"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/original-locks/holdout.sha256",
+      "mode": "100644",
+      "git_oid": "d7a58da225771a8fe997cb081992b905bcb6d6c0",
+      "bytes": 1998,
+      "sha256": "e043f36ca51a1d4c53e31fb5a9be1a085533d63487b39bfdddd56fe74aabc58d"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/original-locks/policy.sha256",
+      "mode": "100644",
+      "git_oid": "c286f160e38bf3b9e78c7c122b3f2dbe15248c2a",
+      "bytes": 719,
+      "sha256": "5ffa74e1c24bc732800e08da0abfba1d7730636498f9f96534605b39d5ce5fdb"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/pilot.jobs.json",
+      "mode": "100644",
+      "git_oid": "b56591954b6fb91c79134f8f79b009bfae576767",
+      "bytes": 1083,
+      "sha256": "7a96939360adaf050000d9eb195954d5504d4b8111cdb17db5c00c238f9cebbd"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/prepare.py",
+      "mode": "100644",
+      "git_oid": "58aa8fa686be713028f65c49b20029500a1daab1",
+      "bytes": 7327,
+      "sha256": "f9960e6223fb3d227a8a551ee864dd0474fd2bda696707801e591ba1e58ec4c8"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/protocol-frozen-utc.txt",
+      "mode": "100644",
+      "git_oid": "d293085c103decaff5fb1c95a84be482e47ea3cf",
+      "bytes": 21,
+      "sha256": "99be05aa87cea2c393724a353142848d106ea51a9d157aab6ad303d047874e65"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/protocol.md",
+      "mode": "100644",
+      "git_oid": "625bc53b393e34db0e994b88b49009c99e0b0f6a",
+      "bytes": 1819,
+      "sha256": "522adeac2757d26545fac5143982e944f299208944a70010b6bcbab410e0b797"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/publication.sha256",
+      "mode": "100644",
+      "git_oid": "06a5490b6f15b03c541050e88115dffcc818a405",
+      "bytes": 3398,
+      "sha256": "63b8799b8ca3a895fbe82dab6e08647a6bb0c74d93dab25527e83b6ce0deb9c7"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/remainder.jobs.json",
+      "mode": "100644",
+      "git_oid": "b844bec5556bc35f41618619efdb077a3514d7c3",
+      "bytes": 7455,
+      "sha256": "5423559533def8ec773a1270aa8876ff59dac013b3ca6e62c675018c693ff4a7"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/reproduce.sh",
+      "mode": "100755",
+      "git_oid": "12a25a61a7f124791bd32b7f22536ec525c06477",
+      "bytes": 1773,
+      "sha256": "5f11b6b4209471223069a47b222fed728dd668f938febe0e014985e7ef893888"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/pilot-run.jsonl",
+      "mode": "100644",
+      "git_oid": "e344cbc963c7fd451730830e76674815b46ed608",
+      "bytes": 784,
+      "sha256": "da85e78e429add0fc0818c1b3fe41b4dc85b876e40058fc67c259df1c077faa9"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/pilot.sqlite",
+      "mode": "100644",
+      "git_oid": "2b23eb2d396891d2e975240111fda077fe1d6231",
+      "bytes": 397312,
+      "sha256": "95ac268ccc210e0a157b258f513c5162439532c660c020d7800d50f4320166e2"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/raw-evidence.json",
+      "mode": "100644",
+      "git_oid": "742a242f2b40f52f3bbc48b21fadf7f46094de2f",
+      "bytes": 2742591,
+      "sha256": "765085a6c4258b44f74afdea0dcb8c460193b09b19f989044559128cd4bbf997"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/remainder-run.jsonl",
+      "mode": "100644",
+      "git_oid": "45b9dd37514be88414bef544e6bf61be1367e7f1",
+      "bytes": 4990,
+      "sha256": "37b4cd33cde5be0e2f9ee2947cb0fd1d0dfde9d1a7c877df2e40f38496f748bf"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/remainder.sqlite",
+      "mode": "100644",
+      "git_oid": "2b748b595b065e336a014f0b6a2ca11d008a5d30",
+      "bytes": 2383872,
+      "sha256": "d7a6ed58f27a4e24370f5e3951bce884234b75e4b447966f072140ce1107fde1"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/replay.log",
+      "mode": "100644",
+      "git_oid": "6214b1982672537b87f4cd72f58c67c86f9ccbf2",
+      "bytes": 949,
+      "sha256": "cd67741fcb575ad9aafb688d9e154af52cf05cc5dd49a831d829d928acf94da7"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/rows.tsv",
+      "mode": "100644",
+      "git_oid": "7feb57efa7ab359e7927977bb527bf088ba808c5",
+      "bytes": 3359,
+      "sha256": "e1e5ca040245678f5046b87743de7011ab1189ea740e393c4d290ddbb57c3d7a"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/results/summary.tsv",
+      "mode": "100644",
+      "git_oid": "480c9f58348f1dc383b4609831fdf0a2b168d83c",
+      "bytes": 1015,
+      "sha256": "dd2fa6ee72bb8328b46fcdfe7d4b47637bd1a1df3ea45f7a0f53665c2080abd6"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/score.py",
+      "mode": "100644",
+      "git_oid": "20019f551c708bd0a78978e292f1f094331fd652",
+      "bytes": 6562,
+      "sha256": "7f71c2f0110513090810e12ce7213e2d45f253f2a70d5d8b0891d4f1a45a6df5"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/screening.md",
+      "mode": "100644",
+      "git_oid": "9e08dfea5c5fb94e46af7b29c3c645b061f2e4c0",
+      "bytes": 1936,
+      "sha256": "a89c2f2b073b3ab86590ad48128318c1a28b1d7549a98730bba4110349e1f7a6"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/source-audit.json",
+      "mode": "100644",
+      "git_oid": "4d77cd56d6103a624424099dd0bf414165826867",
+      "bytes": 561,
+      "sha256": "80431b8aedb15036735966b8582d8711c9e6e4e58c5424c77a4bffa71449b504"
+    },
+    {
+      "path": "studies/independent-receipts-2026-11-27/verify.py",
+      "mode": "100644",
+      "git_oid": "c2ae13bb0b246ce93cdf72c72a1f8dd31be6b73e",
+      "bytes": 2095,
+      "sha256": "03a5855c7d9496dbefe9d80f3de62929d3350051a754f78576681689df3928ca"
+    },
+    {
+      "path": "tools/fetch-archive-scans.py",
+      "mode": "100644",
+      "git_oid": "83f8cdb7986270c904d78f63bf86f9f108eac456",
+      "bytes": 1772,
+      "sha256": "ee09351882eec74ad4b6f719616983aab123f00147bccc9acdca61fcae8cf205"
+    }
+  ]
+}

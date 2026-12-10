@@ -1,0 +1,1 @@
+"""AVSA plugins _stamp."""
